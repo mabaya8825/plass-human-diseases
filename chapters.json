@@ -1,0 +1,4814 @@
+[
+ {
+  "scene": 1,
+  "title": "Welcome",
+  "region": "Introduction",
+  "startMs": 0
+ },
+ {
+  "scene": 2,
+  "title": "Alzheimer disease",
+  "region": "Head and Brain",
+  "startMs": 15700
+ },
+ {
+  "scene": 3,
+  "title": "Parkinson disease",
+  "region": "Head and Brain",
+  "startMs": 75700
+ },
+ {
+  "scene": 4,
+  "title": "Ischemic stroke",
+  "region": "Head and Brain",
+  "startMs": 135700
+ },
+ {
+  "scene": 5,
+  "title": "Hemorrhagic stroke",
+  "region": "Head and Brain",
+  "startMs": 195700
+ },
+ {
+  "scene": 6,
+  "title": "Epilepsy",
+  "region": "Head and Brain",
+  "startMs": 255700
+ },
+ {
+  "scene": 7,
+  "title": "Migraine",
+  "region": "Head and Brain",
+  "startMs": 315700
+ },
+ {
+  "scene": 8,
+  "title": "Meningitis",
+  "region": "Head and Brain",
+  "startMs": 375700
+ },
+ {
+  "scene": 9,
+  "title": "Encephalitis",
+  "region": "Head and Brain",
+  "startMs": 435700
+ },
+ {
+  "scene": 10,
+  "title": "Glioblastoma",
+  "region": "Head and Brain",
+  "startMs": 495700
+ },
+ {
+  "scene": 11,
+  "title": "Hydrocephalus",
+  "region": "Head and Brain",
+  "startMs": 555700
+ },
+ {
+  "scene": 12,
+  "title": "Multiple sclerosis",
+  "region": "Back and Spine",
+  "startMs": 615700
+ },
+ {
+  "scene": 13,
+  "title": "Amyotrophic lateral sclerosis",
+  "region": "Back and Spine",
+  "startMs": 675700
+ },
+ {
+  "scene": 14,
+  "title": "Guillain-Barré syndrome",
+  "region": "Whole Body",
+  "startMs": 735700
+ },
+ {
+  "scene": 15,
+  "title": "Carpal tunnel syndrome",
+  "region": "Upper Limbs",
+  "startMs": 795700
+ },
+ {
+  "scene": 16,
+  "title": "Diabetic neuropathy",
+  "region": "Whole Body",
+  "startMs": 855700
+ },
+ {
+  "scene": 17,
+  "title": "Cataract",
+  "region": "Eyes",
+  "startMs": 915700
+ },
+ {
+  "scene": 18,
+  "title": "Glaucoma",
+  "region": "Eyes",
+  "startMs": 975700
+ },
+ {
+  "scene": 19,
+  "title": "Macular degeneration",
+  "region": "Eyes",
+  "startMs": 1035700
+ },
+ {
+  "scene": 20,
+  "title": "Retinal detachment",
+  "region": "Eyes",
+  "startMs": 1095700
+ },
+ {
+  "scene": 21,
+  "title": "Diabetic retinopathy",
+  "region": "Eyes",
+  "startMs": 1155700
+ },
+ {
+  "scene": 22,
+  "title": "Conjunctivitis",
+  "region": "Eyes",
+  "startMs": 1215700
+ },
+ {
+  "scene": 23,
+  "title": "Keratoconus",
+  "region": "Eyes",
+  "startMs": 1275700
+ },
+ {
+  "scene": 24,
+  "title": "Otitis media",
+  "region": "Ears",
+  "startMs": 1335700
+ },
+ {
+  "scene": 25,
+  "title": "Otitis externa",
+  "region": "Ears",
+  "startMs": 1395700
+ },
+ {
+  "scene": 26,
+  "title": "Ménière disease",
+  "region": "Ears",
+  "startMs": 1455700
+ },
+ {
+  "scene": 27,
+  "title": "Benign positional vertigo",
+  "region": "Ears",
+  "startMs": 1515700
+ },
+ {
+  "scene": 28,
+  "title": "Allergic rhinitis",
+  "region": "Face and Oral Cavity",
+  "startMs": 1575700
+ },
+ {
+  "scene": 29,
+  "title": "Sinusitis",
+  "region": "Face and Oral Cavity",
+  "startMs": 1635700
+ },
+ {
+  "scene": 30,
+  "title": "Tonsillitis",
+  "region": "Neck and Throat",
+  "startMs": 1695700
+ },
+ {
+  "scene": 31,
+  "title": "Laryngitis",
+  "region": "Neck and Throat",
+  "startMs": 1755700
+ },
+ {
+  "scene": 32,
+  "title": "Coronary artery disease",
+  "region": "Chest and Thorax",
+  "startMs": 1815700
+ },
+ {
+  "scene": 33,
+  "title": "Myocardial infarction",
+  "region": "Chest and Thorax",
+  "startMs": 1875700
+ },
+ {
+  "scene": 34,
+  "title": "Heart failure",
+  "region": "Chest and Thorax",
+  "startMs": 1935700
+ },
+ {
+  "scene": 35,
+  "title": "Atrial fibrillation",
+  "region": "Chest and Thorax",
+  "startMs": 1995700
+ },
+ {
+  "scene": 36,
+  "title": "Ventricular tachycardia",
+  "region": "Chest and Thorax",
+  "startMs": 2055700
+ },
+ {
+  "scene": 37,
+  "title": "Aortic stenosis",
+  "region": "Chest and Thorax",
+  "startMs": 2115700
+ },
+ {
+  "scene": 38,
+  "title": "Mitral regurgitation",
+  "region": "Chest and Thorax",
+  "startMs": 2175700
+ },
+ {
+  "scene": 39,
+  "title": "Endocarditis",
+  "region": "Chest and Thorax",
+  "startMs": 2235700
+ },
+ {
+  "scene": 40,
+  "title": "Myocarditis",
+  "region": "Chest and Thorax",
+  "startMs": 2295700
+ },
+ {
+  "scene": 41,
+  "title": "Pericarditis",
+  "region": "Chest and Thorax",
+  "startMs": 2355700
+ },
+ {
+  "scene": 42,
+  "title": "Hypertension",
+  "region": "Whole Body",
+  "startMs": 2415700
+ },
+ {
+  "scene": 43,
+  "title": "Peripheral artery disease",
+  "region": "Whole Body",
+  "startMs": 2475700
+ },
+ {
+  "scene": 44,
+  "title": "Aortic aneurysm",
+  "region": "Whole Body",
+  "startMs": 2535700
+ },
+ {
+  "scene": 45,
+  "title": "Deep vein thrombosis",
+  "region": "Whole Body",
+  "startMs": 2595700
+ },
+ {
+  "scene": 46,
+  "title": "Varicose veins",
+  "region": "Whole Body",
+  "startMs": 2655700
+ },
+ {
+  "scene": 47,
+  "title": "Asthma",
+  "region": "Chest and Thorax",
+  "startMs": 2715700
+ },
+ {
+  "scene": 48,
+  "title": "COPD",
+  "region": "Chest and Thorax",
+  "startMs": 2775700
+ },
+ {
+  "scene": 49,
+  "title": "Pneumonia",
+  "region": "Chest and Thorax",
+  "startMs": 2835700
+ },
+ {
+  "scene": 50,
+  "title": "Pulmonary tuberculosis",
+  "region": "Chest and Thorax",
+  "startMs": 2895700
+ },
+ {
+  "scene": 51,
+  "title": "Pulmonary fibrosis",
+  "region": "Chest and Thorax",
+  "startMs": 2955700
+ },
+ {
+  "scene": 52,
+  "title": "Lung cancer",
+  "region": "Chest and Thorax",
+  "startMs": 3015700
+ },
+ {
+  "scene": 53,
+  "title": "Pulmonary embolism",
+  "region": "Chest and Thorax",
+  "startMs": 3075700
+ },
+ {
+  "scene": 54,
+  "title": "Pneumothorax",
+  "region": "Chest and Thorax",
+  "startMs": 3135700
+ },
+ {
+  "scene": 55,
+  "title": "Pleural effusion",
+  "region": "Chest and Thorax",
+  "startMs": 3195700
+ },
+ {
+  "scene": 56,
+  "title": "Bronchiectasis",
+  "region": "Chest and Thorax",
+  "startMs": 3255700
+ },
+ {
+  "scene": 57,
+  "title": "GERD",
+  "region": "Chest and Thorax",
+  "startMs": 3315700
+ },
+ {
+  "scene": 58,
+  "title": "Achalasia",
+  "region": "Chest and Thorax",
+  "startMs": 3375700
+ },
+ {
+  "scene": 59,
+  "title": "Peptic ulcer disease",
+  "region": "Upper Abdomen",
+  "startMs": 3435700
+ },
+ {
+  "scene": 60,
+  "title": "Gastritis",
+  "region": "Upper Abdomen",
+  "startMs": 3495700
+ },
+ {
+  "scene": 61,
+  "title": "Gastric cancer",
+  "region": "Upper Abdomen",
+  "startMs": 3555700
+ },
+ {
+  "scene": 62,
+  "title": "Celiac disease",
+  "region": "Lower Abdomen",
+  "startMs": 3615700
+ },
+ {
+  "scene": 63,
+  "title": "Crohn disease",
+  "region": "Lower Abdomen",
+  "startMs": 3675700
+ },
+ {
+  "scene": 64,
+  "title": "Ulcerative colitis",
+  "region": "Lower Abdomen",
+  "startMs": 3735700
+ },
+ {
+  "scene": 65,
+  "title": "Diverticulitis",
+  "region": "Lower Abdomen",
+  "startMs": 3795700
+ },
+ {
+  "scene": 66,
+  "title": "Colorectal cancer",
+  "region": "Lower Abdomen",
+  "startMs": 3855700
+ },
+ {
+  "scene": 67,
+  "title": "Appendicitis",
+  "region": "Lower Abdomen",
+  "startMs": 3915700
+ },
+ {
+  "scene": 68,
+  "title": "Hemorrhoids",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 3975700
+ },
+ {
+  "scene": 69,
+  "title": "Hepatitis B",
+  "region": "Upper Abdomen",
+  "startMs": 4035700
+ },
+ {
+  "scene": 70,
+  "title": "Hepatitis C",
+  "region": "Upper Abdomen",
+  "startMs": 4095700
+ },
+ {
+  "scene": 71,
+  "title": "Cirrhosis",
+  "region": "Upper Abdomen",
+  "startMs": 4155700
+ },
+ {
+  "scene": 72,
+  "title": "Metabolic dysfunction-associated steatotic liver disease",
+  "region": "Upper Abdomen",
+  "startMs": 4215700
+ },
+ {
+  "scene": 73,
+  "title": "Hepatocellular carcinoma",
+  "region": "Upper Abdomen",
+  "startMs": 4275700
+ },
+ {
+  "scene": 74,
+  "title": "Gallstones",
+  "region": "Upper Abdomen",
+  "startMs": 4335700
+ },
+ {
+  "scene": 75,
+  "title": "Cholecystitis",
+  "region": "Upper Abdomen",
+  "startMs": 4395700
+ },
+ {
+  "scene": 76,
+  "title": "Acute pancreatitis",
+  "region": "Upper Abdomen",
+  "startMs": 4455700
+ },
+ {
+  "scene": 77,
+  "title": "Chronic pancreatitis",
+  "region": "Upper Abdomen",
+  "startMs": 4515700
+ },
+ {
+  "scene": 78,
+  "title": "Pancreatic cancer",
+  "region": "Upper Abdomen",
+  "startMs": 4575700
+ },
+ {
+  "scene": 79,
+  "title": "Chronic kidney disease",
+  "region": "Upper Abdomen",
+  "startMs": 4635700
+ },
+ {
+  "scene": 80,
+  "title": "Acute kidney injury",
+  "region": "Upper Abdomen",
+  "startMs": 4695700
+ },
+ {
+  "scene": 81,
+  "title": "Kidney stones",
+  "region": "Upper Abdomen",
+  "startMs": 4755700
+ },
+ {
+  "scene": 82,
+  "title": "Pyelonephritis",
+  "region": "Upper Abdomen",
+  "startMs": 4815700
+ },
+ {
+  "scene": 83,
+  "title": "Polycystic kidney disease",
+  "region": "Upper Abdomen",
+  "startMs": 4875700
+ },
+ {
+  "scene": 84,
+  "title": "Cystitis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 4935700
+ },
+ {
+  "scene": 85,
+  "title": "Bladder cancer",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 4995700
+ },
+ {
+  "scene": 86,
+  "title": "Benign prostatic hyperplasia",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 5055700
+ },
+ {
+  "scene": 87,
+  "title": "Prostate cancer",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 5115700
+ },
+ {
+  "scene": 88,
+  "title": "Osteoporosis",
+  "region": "Whole Body",
+  "startMs": 5175700
+ },
+ {
+  "scene": 89,
+  "title": "Osteomyelitis",
+  "region": "Whole Body",
+  "startMs": 5235700
+ },
+ {
+  "scene": 90,
+  "title": "Osteosarcoma",
+  "region": "Whole Body",
+  "startMs": 5295700
+ },
+ {
+  "scene": 91,
+  "title": "Osteoarthritis",
+  "region": "Whole Body",
+  "startMs": 5355700
+ },
+ {
+  "scene": 92,
+  "title": "Rheumatoid arthritis",
+  "region": "Whole Body",
+  "startMs": 5415700
+ },
+ {
+  "scene": 93,
+  "title": "Gout",
+  "region": "Whole Body",
+  "startMs": 5475700
+ },
+ {
+  "scene": 94,
+  "title": "Herniated disc",
+  "region": "Back and Spine",
+  "startMs": 5535700
+ },
+ {
+  "scene": 95,
+  "title": "Scoliosis",
+  "region": "Back and Spine",
+  "startMs": 5595700
+ },
+ {
+  "scene": 96,
+  "title": "Duchenne muscular dystrophy",
+  "region": "Whole Body",
+  "startMs": 5655700
+ },
+ {
+  "scene": 97,
+  "title": "Myasthenia gravis",
+  "region": "Whole Body",
+  "startMs": 5715700
+ },
+ {
+  "scene": 98,
+  "title": "Atopic dermatitis",
+  "region": "Skin and Body Surface",
+  "startMs": 5775700
+ },
+ {
+  "scene": 99,
+  "title": "Psoriasis",
+  "region": "Skin and Body Surface",
+  "startMs": 5835700
+ },
+ {
+  "scene": 100,
+  "title": "Acne vulgaris",
+  "region": "Skin and Body Surface",
+  "startMs": 5895700
+ },
+ {
+  "scene": 101,
+  "title": "Cellulitis",
+  "region": "Skin and Body Surface",
+  "startMs": 5955700
+ },
+ {
+  "scene": 102,
+  "title": "Melanoma",
+  "region": "Skin and Body Surface",
+  "startMs": 6015700
+ },
+ {
+  "scene": 103,
+  "title": "Basal cell carcinoma",
+  "region": "Skin and Body Surface",
+  "startMs": 6075700
+ },
+ {
+  "scene": 104,
+  "title": "Vitiligo",
+  "region": "Skin and Body Surface",
+  "startMs": 6135700
+ },
+ {
+  "scene": 105,
+  "title": "Alopecia areata",
+  "region": "Skin and Body Surface",
+  "startMs": 6195700
+ },
+ {
+  "scene": 106,
+  "title": "Graves disease",
+  "region": "Neck and Throat",
+  "startMs": 6255700
+ },
+ {
+  "scene": 107,
+  "title": "Hashimoto thyroiditis",
+  "region": "Neck and Throat",
+  "startMs": 6315700
+ },
+ {
+  "scene": 108,
+  "title": "Thyroid cancer",
+  "region": "Neck and Throat",
+  "startMs": 6375700
+ },
+ {
+  "scene": 109,
+  "title": "Type 1 diabetes",
+  "region": "Upper Abdomen",
+  "startMs": 6435700
+ },
+ {
+  "scene": 110,
+  "title": "Type 2 diabetes",
+  "region": "Whole Body",
+  "startMs": 6495700
+ },
+ {
+  "scene": 111,
+  "title": "Addison disease",
+  "region": "Upper Abdomen",
+  "startMs": 6555700
+ },
+ {
+  "scene": 112,
+  "title": "Cushing syndrome",
+  "region": "Upper Abdomen",
+  "startMs": 6615700
+ },
+ {
+  "scene": 113,
+  "title": "Acromegaly",
+  "region": "Head and Brain",
+  "startMs": 6675700
+ },
+ {
+  "scene": 114,
+  "title": "Primary hyperparathyroidism",
+  "region": "Neck and Throat",
+  "startMs": 6735700
+ },
+ {
+  "scene": 115,
+  "title": "Polycystic ovary syndrome",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 6795700
+ },
+ {
+  "scene": 116,
+  "title": "Endometriosis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 6855700
+ },
+ {
+  "scene": 117,
+  "title": "Uterine fibroids",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 6915700
+ },
+ {
+  "scene": 118,
+  "title": "Cervical cancer",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 6975700
+ },
+ {
+  "scene": 119,
+  "title": "Ovarian cancer",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 7035700
+ },
+ {
+  "scene": 120,
+  "title": "Breast cancer",
+  "region": "Chest and Thorax",
+  "startMs": 7095700
+ },
+ {
+  "scene": 121,
+  "title": "Testicular cancer",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 7155700
+ },
+ {
+  "scene": 122,
+  "title": "Testicular torsion",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 7215700
+ },
+ {
+  "scene": 123,
+  "title": "Iron deficiency anemia",
+  "region": "Whole Body",
+  "startMs": 7275700
+ },
+ {
+  "scene": 124,
+  "title": "Sickle cell disease",
+  "region": "Whole Body",
+  "startMs": 7335700
+ },
+ {
+  "scene": 125,
+  "title": "Thalassemia",
+  "region": "Whole Body",
+  "startMs": 7395700
+ },
+ {
+  "scene": 126,
+  "title": "Hemophilia A",
+  "region": "Whole Body",
+  "startMs": 7455700
+ },
+ {
+  "scene": 127,
+  "title": "Acute myeloid leukemia",
+  "region": "Whole Body",
+  "startMs": 7515700
+ },
+ {
+  "scene": 128,
+  "title": "Hodgkin lymphoma",
+  "region": "Whole Body",
+  "startMs": 7575700
+ },
+ {
+  "scene": 129,
+  "title": "HIV infection",
+  "region": "Whole Body",
+  "startMs": 7635700
+ },
+ {
+  "scene": 130,
+  "title": "Systemic lupus erythematosus",
+  "region": "Whole Body",
+  "startMs": 7695700
+ },
+ {
+  "scene": 131,
+  "title": "Systemic sclerosis",
+  "region": "Whole Body",
+  "startMs": 7755700
+ },
+ {
+  "scene": 132,
+  "title": "Sepsis",
+  "region": "Whole Body",
+  "startMs": 7815700
+ },
+ {
+  "scene": 133,
+  "title": "Influenza",
+  "region": "Whole Body",
+  "startMs": 7875700
+ },
+ {
+  "scene": 134,
+  "title": "COVID-19",
+  "region": "Whole Body",
+  "startMs": 7935700
+ },
+ {
+  "scene": 135,
+  "title": "Malaria",
+  "region": "Whole Body",
+  "startMs": 7995700
+ },
+ {
+  "scene": 136,
+  "title": "Dengue",
+  "region": "Whole Body",
+  "startMs": 8055700
+ },
+ {
+  "scene": 137,
+  "title": "Cystic fibrosis",
+  "region": "Whole Body",
+  "startMs": 8115700
+ },
+ {
+  "scene": 138,
+  "title": "Down syndrome",
+  "region": "Whole Body",
+  "startMs": 8175700
+ },
+ {
+  "scene": 139,
+  "title": "Huntington disease",
+  "region": "Head and Brain",
+  "startMs": 8235700
+ },
+ {
+  "scene": 140,
+  "title": "Frontotemporal dementia",
+  "region": "Head and Brain",
+  "startMs": 8295700
+ },
+ {
+  "scene": 141,
+  "title": "Lewy body dementia",
+  "region": "Head and Brain",
+  "startMs": 8355700
+ },
+ {
+  "scene": 142,
+  "title": "Vascular dementia",
+  "region": "Head and Brain",
+  "startMs": 8415700
+ },
+ {
+  "scene": 143,
+  "title": "Creutzfeldt-Jakob disease",
+  "region": "Head and Brain",
+  "startMs": 8475700
+ },
+ {
+  "scene": 144,
+  "title": "Essential tremor",
+  "region": "Head and Brain",
+  "startMs": 8535700
+ },
+ {
+  "scene": 145,
+  "title": "Dystonia",
+  "region": "Head and Brain",
+  "startMs": 8595700
+ },
+ {
+  "scene": 146,
+  "title": "Cluster headache",
+  "region": "Head and Brain",
+  "startMs": 8655700
+ },
+ {
+  "scene": 147,
+  "title": "Tension-type headache",
+  "region": "Head and Brain",
+  "startMs": 8715700
+ },
+ {
+  "scene": 148,
+  "title": "Narcolepsy",
+  "region": "Head and Brain",
+  "startMs": 8775700
+ },
+ {
+  "scene": 149,
+  "title": "Restless legs syndrome",
+  "region": "Head and Brain",
+  "startMs": 8835700
+ },
+ {
+  "scene": 150,
+  "title": "Subdural hematoma",
+  "region": "Head and Brain",
+  "startMs": 8895700
+ },
+ {
+  "scene": 151,
+  "title": "Meningioma",
+  "region": "Head and Brain",
+  "startMs": 8955700
+ },
+ {
+  "scene": 152,
+  "title": "Brain abscess",
+  "region": "Head and Brain",
+  "startMs": 9015700
+ },
+ {
+  "scene": 153,
+  "title": "Transverse myelitis",
+  "region": "Back and Spine",
+  "startMs": 9075700
+ },
+ {
+  "scene": 154,
+  "title": "Syringomyelia",
+  "region": "Back and Spine",
+  "startMs": 9135700
+ },
+ {
+  "scene": 155,
+  "title": "Trigeminal neuralgia",
+  "region": "Whole Body",
+  "startMs": 9195700
+ },
+ {
+  "scene": 156,
+  "title": "Bell palsy",
+  "region": "Whole Body",
+  "startMs": 9255700
+ },
+ {
+  "scene": 157,
+  "title": "Charcot-Marie-Tooth disease",
+  "region": "Whole Body",
+  "startMs": 9315700
+ },
+ {
+  "scene": 158,
+  "title": "Chronic inflammatory demyelinating polyneuropathy",
+  "region": "Whole Body",
+  "startMs": 9375700
+ },
+ {
+  "scene": 159,
+  "title": "Uveitis",
+  "region": "Eyes",
+  "startMs": 9435700
+ },
+ {
+  "scene": 160,
+  "title": "Dry eye disease",
+  "region": "Eyes",
+  "startMs": 9495700
+ },
+ {
+  "scene": 161,
+  "title": "Amblyopia",
+  "region": "Eyes",
+  "startMs": 9555700
+ },
+ {
+  "scene": 162,
+  "title": "Strabismus",
+  "region": "Eyes",
+  "startMs": 9615700
+ },
+ {
+  "scene": 163,
+  "title": "Blepharitis",
+  "region": "Eyes",
+  "startMs": 9675700
+ },
+ {
+  "scene": 164,
+  "title": "Chalazion",
+  "region": "Eyes",
+  "startMs": 9735700
+ },
+ {
+  "scene": 165,
+  "title": "Corneal ulcer",
+  "region": "Eyes",
+  "startMs": 9795700
+ },
+ {
+  "scene": 166,
+  "title": "Retinitis pigmentosa",
+  "region": "Eyes",
+  "startMs": 9855700
+ },
+ {
+  "scene": 167,
+  "title": "Retinal vein occlusion",
+  "region": "Eyes",
+  "startMs": 9915700
+ },
+ {
+  "scene": 168,
+  "title": "Optic neuritis",
+  "region": "Eyes",
+  "startMs": 9975700
+ },
+ {
+  "scene": 169,
+  "title": "Cholesteatoma",
+  "region": "Ears",
+  "startMs": 10035700
+ },
+ {
+  "scene": 170,
+  "title": "Otosclerosis",
+  "region": "Ears",
+  "startMs": 10095700
+ },
+ {
+  "scene": 171,
+  "title": "Tympanic membrane perforation",
+  "region": "Ears",
+  "startMs": 10155700
+ },
+ {
+  "scene": 172,
+  "title": "Vestibular neuritis",
+  "region": "Ears",
+  "startMs": 10215700
+ },
+ {
+  "scene": 173,
+  "title": "Nasal polyps",
+  "region": "Face and Oral Cavity",
+  "startMs": 10275700
+ },
+ {
+  "scene": 174,
+  "title": "Deviated nasal septum",
+  "region": "Face and Oral Cavity",
+  "startMs": 10335700
+ },
+ {
+  "scene": 175,
+  "title": "Peritonsillar abscess",
+  "region": "Neck and Throat",
+  "startMs": 10395700
+ },
+ {
+  "scene": 176,
+  "title": "Laryngeal cancer",
+  "region": "Neck and Throat",
+  "startMs": 10455700
+ },
+ {
+  "scene": 177,
+  "title": "Oral candidiasis",
+  "region": "Face and Oral Cavity",
+  "startMs": 10515700
+ },
+ {
+  "scene": 178,
+  "title": "Periodontitis",
+  "region": "Face and Oral Cavity",
+  "startMs": 10575700
+ },
+ {
+  "scene": 179,
+  "title": "Hypertrophic cardiomyopathy",
+  "region": "Chest and Thorax",
+  "startMs": 10635700
+ },
+ {
+  "scene": 180,
+  "title": "Dilated cardiomyopathy",
+  "region": "Chest and Thorax",
+  "startMs": 10695700
+ },
+ {
+  "scene": 181,
+  "title": "Restrictive cardiomyopathy",
+  "region": "Chest and Thorax",
+  "startMs": 10755700
+ },
+ {
+  "scene": 182,
+  "title": "Atrial flutter",
+  "region": "Chest and Thorax",
+  "startMs": 10815700
+ },
+ {
+  "scene": 183,
+  "title": "Supraventricular tachycardia",
+  "region": "Chest and Thorax",
+  "startMs": 10875700
+ },
+ {
+  "scene": 184,
+  "title": "Complete heart block",
+  "region": "Chest and Thorax",
+  "startMs": 10935700
+ },
+ {
+  "scene": 185,
+  "title": "Long QT syndrome",
+  "region": "Chest and Thorax",
+  "startMs": 10995700
+ },
+ {
+  "scene": 186,
+  "title": "Mitral stenosis",
+  "region": "Chest and Thorax",
+  "startMs": 11055700
+ },
+ {
+  "scene": 187,
+  "title": "Aortic regurgitation",
+  "region": "Chest and Thorax",
+  "startMs": 11115700
+ },
+ {
+  "scene": 188,
+  "title": "Cardiac tamponade",
+  "region": "Chest and Thorax",
+  "startMs": 11175700
+ },
+ {
+  "scene": 189,
+  "title": "Atherosclerosis",
+  "region": "Whole Body",
+  "startMs": 11235700
+ },
+ {
+  "scene": 190,
+  "title": "Aortic dissection",
+  "region": "Whole Body",
+  "startMs": 11295700
+ },
+ {
+  "scene": 191,
+  "title": "Raynaud phenomenon",
+  "region": "Whole Body",
+  "startMs": 11355700
+ },
+ {
+  "scene": 192,
+  "title": "Takayasu arteritis",
+  "region": "Whole Body",
+  "startMs": 11415700
+ },
+ {
+  "scene": 193,
+  "title": "Chronic venous insufficiency",
+  "region": "Whole Body",
+  "startMs": 11475700
+ },
+ {
+  "scene": 194,
+  "title": "Acute respiratory distress syndrome",
+  "region": "Chest and Thorax",
+  "startMs": 11535700
+ },
+ {
+  "scene": 195,
+  "title": "Sarcoidosis",
+  "region": "Chest and Thorax",
+  "startMs": 11595700
+ },
+ {
+  "scene": 196,
+  "title": "Silicosis",
+  "region": "Chest and Thorax",
+  "startMs": 11655700
+ },
+ {
+  "scene": 197,
+  "title": "Asbestosis",
+  "region": "Chest and Thorax",
+  "startMs": 11715700
+ },
+ {
+  "scene": 198,
+  "title": "Hypersensitivity pneumonitis",
+  "region": "Chest and Thorax",
+  "startMs": 11775700
+ },
+ {
+  "scene": 199,
+  "title": "Pulmonary hypertension",
+  "region": "Chest and Thorax",
+  "startMs": 11835700
+ },
+ {
+  "scene": 200,
+  "title": "Lung abscess",
+  "region": "Chest and Thorax",
+  "startMs": 11895700
+ },
+ {
+  "scene": 201,
+  "title": "Acute bronchitis",
+  "region": "Chest and Thorax",
+  "startMs": 11955700
+ },
+ {
+  "scene": 202,
+  "title": "Empyema",
+  "region": "Chest and Thorax",
+  "startMs": 12015700
+ },
+ {
+  "scene": 203,
+  "title": "Obstructive sleep apnea",
+  "region": "Neck and Throat",
+  "startMs": 12075700
+ },
+ {
+  "scene": 204,
+  "title": "Barrett esophagus",
+  "region": "Chest and Thorax",
+  "startMs": 12135700
+ },
+ {
+  "scene": 205,
+  "title": "Eosinophilic esophagitis",
+  "region": "Chest and Thorax",
+  "startMs": 12195700
+ },
+ {
+  "scene": 206,
+  "title": "Esophageal cancer",
+  "region": "Chest and Thorax",
+  "startMs": 12255700
+ },
+ {
+  "scene": 207,
+  "title": "Gastroparesis",
+  "region": "Upper Abdomen",
+  "startMs": 12315700
+ },
+ {
+  "scene": 208,
+  "title": "Helicobacter pylori infection",
+  "region": "Upper Abdomen",
+  "startMs": 12375700
+ },
+ {
+  "scene": 209,
+  "title": "Irritable bowel syndrome",
+  "region": "Lower Abdomen",
+  "startMs": 12435700
+ },
+ {
+  "scene": 210,
+  "title": "Intestinal obstruction",
+  "region": "Lower Abdomen",
+  "startMs": 12495700
+ },
+ {
+  "scene": 211,
+  "title": "Small intestinal bacterial overgrowth",
+  "region": "Lower Abdomen",
+  "startMs": 12555700
+ },
+ {
+  "scene": 212,
+  "title": "Microscopic colitis",
+  "region": "Lower Abdomen",
+  "startMs": 12615700
+ },
+ {
+  "scene": 213,
+  "title": "Clostridioides difficile infection",
+  "region": "Lower Abdomen",
+  "startMs": 12675700
+ },
+ {
+  "scene": 214,
+  "title": "Anal fissure",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 12735700
+ },
+ {
+  "scene": 215,
+  "title": "Rectal prolapse",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 12795700
+ },
+ {
+  "scene": 216,
+  "title": "Autoimmune hepatitis",
+  "region": "Upper Abdomen",
+  "startMs": 12855700
+ },
+ {
+  "scene": 217,
+  "title": "Primary biliary cholangitis",
+  "region": "Upper Abdomen",
+  "startMs": 12915700
+ },
+ {
+  "scene": 218,
+  "title": "Primary sclerosing cholangitis",
+  "region": "Upper Abdomen",
+  "startMs": 12975700
+ },
+ {
+  "scene": 219,
+  "title": "Wilson disease",
+  "region": "Upper Abdomen",
+  "startMs": 13035700
+ },
+ {
+  "scene": 220,
+  "title": "Hereditary hemochromatosis",
+  "region": "Upper Abdomen",
+  "startMs": 13095700
+ },
+ {
+  "scene": 221,
+  "title": "Alcohol-associated liver disease",
+  "region": "Upper Abdomen",
+  "startMs": 13155700
+ },
+ {
+  "scene": 222,
+  "title": "Acute cholangitis",
+  "region": "Upper Abdomen",
+  "startMs": 13215700
+ },
+ {
+  "scene": 223,
+  "title": "Pancreatic pseudocyst",
+  "region": "Upper Abdomen",
+  "startMs": 13275700
+ },
+ {
+  "scene": 224,
+  "title": "IgA nephropathy",
+  "region": "Upper Abdomen",
+  "startMs": 13335700
+ },
+ {
+  "scene": 225,
+  "title": "Minimal change disease",
+  "region": "Upper Abdomen",
+  "startMs": 13395700
+ },
+ {
+  "scene": 226,
+  "title": "Membranous nephropathy",
+  "region": "Upper Abdomen",
+  "startMs": 13455700
+ },
+ {
+  "scene": 227,
+  "title": "Alport syndrome",
+  "region": "Upper Abdomen",
+  "startMs": 13515700
+ },
+ {
+  "scene": 228,
+  "title": "Hydronephrosis",
+  "region": "Upper Abdomen",
+  "startMs": 13575700
+ },
+ {
+  "scene": 229,
+  "title": "Renal cell carcinoma",
+  "region": "Upper Abdomen",
+  "startMs": 13635700
+ },
+ {
+  "scene": 230,
+  "title": "Overactive bladder",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 13695700
+ },
+ {
+  "scene": 231,
+  "title": "Interstitial cystitis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 13755700
+ },
+ {
+  "scene": 232,
+  "title": "Urethral stricture",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 13815700
+ },
+ {
+  "scene": 233,
+  "title": "Prostatitis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 13875700
+ },
+ {
+  "scene": 234,
+  "title": "Bursitis",
+  "region": "Whole Body",
+  "startMs": 13935700
+ },
+ {
+  "scene": 235,
+  "title": "Tendinitis",
+  "region": "Whole Body",
+  "startMs": 13995700
+ },
+ {
+  "scene": 236,
+  "title": "Ankylosing spondylitis",
+  "region": "Back and Spine",
+  "startMs": 14055700
+ },
+ {
+  "scene": 237,
+  "title": "Psoriatic arthritis",
+  "region": "Whole Body",
+  "startMs": 14115700
+ },
+ {
+  "scene": 238,
+  "title": "Reactive arthritis",
+  "region": "Whole Body",
+  "startMs": 14175700
+ },
+ {
+  "scene": 239,
+  "title": "Septic arthritis",
+  "region": "Whole Body",
+  "startMs": 14235700
+ },
+ {
+  "scene": 240,
+  "title": "Calcium pyrophosphate deposition disease",
+  "region": "Whole Body",
+  "startMs": 14295700
+ },
+ {
+  "scene": 241,
+  "title": "Juvenile idiopathic arthritis",
+  "region": "Whole Body",
+  "startMs": 14355700
+ },
+ {
+  "scene": 242,
+  "title": "Polymyalgia rheumatica",
+  "region": "Whole Body",
+  "startMs": 14415700
+ },
+ {
+  "scene": 243,
+  "title": "Dermatomyositis",
+  "region": "Whole Body",
+  "startMs": 14475700
+ },
+ {
+  "scene": 244,
+  "title": "Inclusion body myositis",
+  "region": "Whole Body",
+  "startMs": 14535700
+ },
+ {
+  "scene": 245,
+  "title": "Becker muscular dystrophy",
+  "region": "Whole Body",
+  "startMs": 14595700
+ },
+ {
+  "scene": 246,
+  "title": "Paget disease of bone",
+  "region": "Whole Body",
+  "startMs": 14655700
+ },
+ {
+  "scene": 247,
+  "title": "Osteomalacia",
+  "region": "Whole Body",
+  "startMs": 14715700
+ },
+ {
+  "scene": 248,
+  "title": "Rickets",
+  "region": "Whole Body",
+  "startMs": 14775700
+ },
+ {
+  "scene": 249,
+  "title": "Osteonecrosis",
+  "region": "Whole Body",
+  "startMs": 14835700
+ },
+ {
+  "scene": 250,
+  "title": "Ewing sarcoma",
+  "region": "Whole Body",
+  "startMs": 14895700
+ },
+ {
+  "scene": 251,
+  "title": "Chondrosarcoma",
+  "region": "Whole Body",
+  "startMs": 14955700
+ },
+ {
+  "scene": 252,
+  "title": "Spinal stenosis",
+  "region": "Back and Spine",
+  "startMs": 15015700
+ },
+ {
+  "scene": 253,
+  "title": "Spondylolisthesis",
+  "region": "Back and Spine",
+  "startMs": 15075700
+ },
+ {
+  "scene": 254,
+  "title": "Adhesive capsulitis",
+  "region": "Upper Limbs",
+  "startMs": 15135700
+ },
+ {
+  "scene": 255,
+  "title": "Rotator cuff tear",
+  "region": "Upper Limbs",
+  "startMs": 15195700
+ },
+ {
+  "scene": 256,
+  "title": "Plantar fasciitis",
+  "region": "Whole Body",
+  "startMs": 15255700
+ },
+ {
+  "scene": 257,
+  "title": "Dupuytren contracture",
+  "region": "Upper Limbs",
+  "startMs": 15315700
+ },
+ {
+  "scene": 258,
+  "title": "Trigger finger",
+  "region": "Upper Limbs",
+  "startMs": 15375700
+ },
+ {
+  "scene": 259,
+  "title": "Rosacea",
+  "region": "Skin and Body Surface",
+  "startMs": 15435700
+ },
+ {
+  "scene": 260,
+  "title": "Seborrheic dermatitis",
+  "region": "Skin and Body Surface",
+  "startMs": 15495700
+ },
+ {
+  "scene": 261,
+  "title": "Contact dermatitis",
+  "region": "Skin and Body Surface",
+  "startMs": 15555700
+ },
+ {
+  "scene": 262,
+  "title": "Hidradenitis suppurativa",
+  "region": "Skin and Body Surface",
+  "startMs": 15615700
+ },
+ {
+  "scene": 263,
+  "title": "Impetigo",
+  "region": "Skin and Body Surface",
+  "startMs": 15675700
+ },
+ {
+  "scene": 264,
+  "title": "Folliculitis",
+  "region": "Skin and Body Surface",
+  "startMs": 15735700
+ },
+ {
+  "scene": 265,
+  "title": "Furuncle",
+  "region": "Skin and Body Surface",
+  "startMs": 15795700
+ },
+ {
+  "scene": 266,
+  "title": "Erysipelas",
+  "region": "Skin and Body Surface",
+  "startMs": 15855700
+ },
+ {
+  "scene": 267,
+  "title": "Tinea corporis",
+  "region": "Skin and Body Surface",
+  "startMs": 15915700
+ },
+ {
+  "scene": 268,
+  "title": "Tinea pedis",
+  "region": "Skin and Body Surface",
+  "startMs": 15975700
+ },
+ {
+  "scene": 269,
+  "title": "Tinea capitis",
+  "region": "Skin and Body Surface",
+  "startMs": 16035700
+ },
+ {
+  "scene": 270,
+  "title": "Tinea versicolor",
+  "region": "Skin and Body Surface",
+  "startMs": 16095700
+ },
+ {
+  "scene": 271,
+  "title": "Scabies",
+  "region": "Skin and Body Surface",
+  "startMs": 16155700
+ },
+ {
+  "scene": 272,
+  "title": "Common warts",
+  "region": "Skin and Body Surface",
+  "startMs": 16215700
+ },
+ {
+  "scene": 273,
+  "title": "Molluscum contagiosum",
+  "region": "Skin and Body Surface",
+  "startMs": 16275700
+ },
+ {
+  "scene": 274,
+  "title": "Urticaria",
+  "region": "Skin and Body Surface",
+  "startMs": 16335700
+ },
+ {
+  "scene": 275,
+  "title": "Pemphigus vulgaris",
+  "region": "Skin and Body Surface",
+  "startMs": 16395700
+ },
+ {
+  "scene": 276,
+  "title": "Bullous pemphigoid",
+  "region": "Skin and Body Surface",
+  "startMs": 16455700
+ },
+ {
+  "scene": 277,
+  "title": "Dermatitis herpetiformis",
+  "region": "Skin and Body Surface",
+  "startMs": 16515700
+ },
+ {
+  "scene": 278,
+  "title": "Lichen planus",
+  "region": "Skin and Body Surface",
+  "startMs": 16575700
+ },
+ {
+  "scene": 279,
+  "title": "Actinic keratosis",
+  "region": "Skin and Body Surface",
+  "startMs": 16635700
+ },
+ {
+  "scene": 280,
+  "title": "Cutaneous squamous cell carcinoma",
+  "region": "Skin and Body Surface",
+  "startMs": 16695700
+ },
+ {
+  "scene": 281,
+  "title": "Androgenetic alopecia",
+  "region": "Skin and Body Surface",
+  "startMs": 16755700
+ },
+ {
+  "scene": 282,
+  "title": "Telogen effluvium",
+  "region": "Skin and Body Surface",
+  "startMs": 16815700
+ },
+ {
+  "scene": 283,
+  "title": "Onychomycosis",
+  "region": "Skin and Body Surface",
+  "startMs": 16875700
+ },
+ {
+  "scene": 284,
+  "title": "Paronychia",
+  "region": "Skin and Body Surface",
+  "startMs": 16935700
+ },
+ {
+  "scene": 285,
+  "title": "Hypothyroidism",
+  "region": "Neck and Throat",
+  "startMs": 16995700
+ },
+ {
+  "scene": 286,
+  "title": "Toxic multinodular goiter",
+  "region": "Neck and Throat",
+  "startMs": 17055700
+ },
+ {
+  "scene": 287,
+  "title": "Toxic thyroid adenoma",
+  "region": "Neck and Throat",
+  "startMs": 17115700
+ },
+ {
+  "scene": 288,
+  "title": "Subacute thyroiditis",
+  "region": "Neck and Throat",
+  "startMs": 17175700
+ },
+ {
+  "scene": 289,
+  "title": "Postpartum thyroiditis",
+  "region": "Neck and Throat",
+  "startMs": 17235700
+ },
+ {
+  "scene": 290,
+  "title": "Congenital hypothyroidism",
+  "region": "Neck and Throat",
+  "startMs": 17295700
+ },
+ {
+  "scene": 291,
+  "title": "Hypoparathyroidism",
+  "region": "Neck and Throat",
+  "startMs": 17355700
+ },
+ {
+  "scene": 292,
+  "title": "Secondary hyperparathyroidism",
+  "region": "Neck and Throat",
+  "startMs": 17415700
+ },
+ {
+  "scene": 293,
+  "title": "Primary aldosteronism",
+  "region": "Upper Abdomen",
+  "startMs": 17475700
+ },
+ {
+  "scene": 294,
+  "title": "Pheochromocytoma",
+  "region": "Upper Abdomen",
+  "startMs": 17535700
+ },
+ {
+  "scene": 295,
+  "title": "Congenital adrenal hyperplasia",
+  "region": "Upper Abdomen",
+  "startMs": 17595700
+ },
+ {
+  "scene": 296,
+  "title": "Adrenocortical carcinoma",
+  "region": "Upper Abdomen",
+  "startMs": 17655700
+ },
+ {
+  "scene": 297,
+  "title": "Secondary adrenal insufficiency",
+  "region": "Head and Brain",
+  "startMs": 17715700
+ },
+ {
+  "scene": 298,
+  "title": "Prolactinoma",
+  "region": "Head and Brain",
+  "startMs": 17775700
+ },
+ {
+  "scene": 299,
+  "title": "Hypopituitarism",
+  "region": "Head and Brain",
+  "startMs": 17835700
+ },
+ {
+  "scene": 300,
+  "title": "Pituitary apoplexy",
+  "region": "Head and Brain",
+  "startMs": 17895700
+ },
+ {
+  "scene": 301,
+  "title": "Growth hormone deficiency",
+  "region": "Head and Brain",
+  "startMs": 17955700
+ },
+ {
+  "scene": 302,
+  "title": "Central diabetes insipidus",
+  "region": "Head and Brain",
+  "startMs": 18015700
+ },
+ {
+  "scene": 303,
+  "title": "Nephrogenic diabetes insipidus",
+  "region": "Upper Abdomen",
+  "startMs": 18075700
+ },
+ {
+  "scene": 304,
+  "title": "Syndrome of inappropriate antidiuresis",
+  "region": "Whole Body",
+  "startMs": 18135700
+ },
+ {
+  "scene": 305,
+  "title": "Insulinoma",
+  "region": "Upper Abdomen",
+  "startMs": 18195700
+ },
+ {
+  "scene": 306,
+  "title": "Glucagonoma",
+  "region": "Upper Abdomen",
+  "startMs": 18255700
+ },
+ {
+  "scene": 307,
+  "title": "Multiple endocrine neoplasia type 1",
+  "region": "Whole Body",
+  "startMs": 18315700
+ },
+ {
+  "scene": 308,
+  "title": "Multiple endocrine neoplasia type 2",
+  "region": "Whole Body",
+  "startMs": 18375700
+ },
+ {
+  "scene": 309,
+  "title": "Familial hypercholesterolemia",
+  "region": "Whole Body",
+  "startMs": 18435700
+ },
+ {
+  "scene": 310,
+  "title": "Functional ovarian cyst",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 18495700
+ },
+ {
+  "scene": 311,
+  "title": "Ovarian torsion",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 18555700
+ },
+ {
+  "scene": 312,
+  "title": "Primary ovarian insufficiency",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 18615700
+ },
+ {
+  "scene": 313,
+  "title": "Adenomyosis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 18675700
+ },
+ {
+  "scene": 314,
+  "title": "Endometrial hyperplasia",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 18735700
+ },
+ {
+  "scene": 315,
+  "title": "Endometrial cancer",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 18795700
+ },
+ {
+  "scene": 316,
+  "title": "Endometritis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 18855700
+ },
+ {
+  "scene": 317,
+  "title": "Pelvic inflammatory disease",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 18915700
+ },
+ {
+  "scene": 318,
+  "title": "Hydrosalpinx",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 18975700
+ },
+ {
+  "scene": 319,
+  "title": "Ectopic pregnancy",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19035700
+ },
+ {
+  "scene": 320,
+  "title": "Cervicitis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19095700
+ },
+ {
+  "scene": 321,
+  "title": "Cervical intraepithelial neoplasia",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19155700
+ },
+ {
+  "scene": 322,
+  "title": "Bacterial vaginosis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19215700
+ },
+ {
+  "scene": 323,
+  "title": "Vulvovaginal candidiasis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19275700
+ },
+ {
+  "scene": 324,
+  "title": "Vulvar lichen sclerosus",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19335700
+ },
+ {
+  "scene": 325,
+  "title": "Bartholin gland cyst",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19395700
+ },
+ {
+  "scene": 326,
+  "title": "Vulvar cancer",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19455700
+ },
+ {
+  "scene": 327,
+  "title": "Lactational mastitis",
+  "region": "Chest and Thorax",
+  "startMs": 19515700
+ },
+ {
+  "scene": 328,
+  "title": "Fibroadenoma",
+  "region": "Chest and Thorax",
+  "startMs": 19575700
+ },
+ {
+  "scene": 329,
+  "title": "Varicocele",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19635700
+ },
+ {
+  "scene": 330,
+  "title": "Hydrocele",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19695700
+ },
+ {
+  "scene": 331,
+  "title": "Epididymitis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19755700
+ },
+ {
+  "scene": 332,
+  "title": "Orchitis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19815700
+ },
+ {
+  "scene": 333,
+  "title": "Cryptorchidism",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19875700
+ },
+ {
+  "scene": 334,
+  "title": "Peyronie disease",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19935700
+ },
+ {
+  "scene": 335,
+  "title": "Pathological phimosis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 19995700
+ },
+ {
+  "scene": 336,
+  "title": "Pernicious anemia",
+  "region": "Whole Body",
+  "startMs": 20055700
+ },
+ {
+  "scene": 337,
+  "title": "Folate deficiency anemia",
+  "region": "Whole Body",
+  "startMs": 20115700
+ },
+ {
+  "scene": 338,
+  "title": "Autoimmune hemolytic anemia",
+  "region": "Whole Body",
+  "startMs": 20175700
+ },
+ {
+  "scene": 339,
+  "title": "Hereditary spherocytosis",
+  "region": "Whole Body",
+  "startMs": 20235700
+ },
+ {
+  "scene": 340,
+  "title": "G6PD deficiency",
+  "region": "Whole Body",
+  "startMs": 20295700
+ },
+ {
+  "scene": 341,
+  "title": "Aplastic anemia",
+  "region": "Whole Body",
+  "startMs": 20355700
+ },
+ {
+  "scene": 342,
+  "title": "Myelodysplastic syndromes",
+  "region": "Whole Body",
+  "startMs": 20415700
+ },
+ {
+  "scene": 343,
+  "title": "Acute lymphoblastic leukemia",
+  "region": "Whole Body",
+  "startMs": 20475700
+ },
+ {
+  "scene": 344,
+  "title": "Chronic myeloid leukemia",
+  "region": "Whole Body",
+  "startMs": 20535700
+ },
+ {
+  "scene": 345,
+  "title": "Chronic lymphocytic leukemia",
+  "region": "Whole Body",
+  "startMs": 20595700
+ },
+ {
+  "scene": 346,
+  "title": "Multiple myeloma",
+  "region": "Whole Body",
+  "startMs": 20655700
+ },
+ {
+  "scene": 347,
+  "title": "Diffuse large B-cell lymphoma",
+  "region": "Whole Body",
+  "startMs": 20715700
+ },
+ {
+  "scene": 348,
+  "title": "Follicular lymphoma",
+  "region": "Whole Body",
+  "startMs": 20775700
+ },
+ {
+  "scene": 349,
+  "title": "Polycythemia vera",
+  "region": "Whole Body",
+  "startMs": 20835700
+ },
+ {
+  "scene": 350,
+  "title": "Essential thrombocythemia",
+  "region": "Whole Body",
+  "startMs": 20895700
+ },
+ {
+  "scene": 351,
+  "title": "Primary myelofibrosis",
+  "region": "Whole Body",
+  "startMs": 20955700
+ },
+ {
+  "scene": 352,
+  "title": "Immune thrombocytopenia",
+  "region": "Whole Body",
+  "startMs": 21015700
+ },
+ {
+  "scene": 353,
+  "title": "Von Willebrand disease",
+  "region": "Whole Body",
+  "startMs": 21075700
+ },
+ {
+  "scene": 354,
+  "title": "Hemophilia B",
+  "region": "Whole Body",
+  "startMs": 21135700
+ },
+ {
+  "scene": 355,
+  "title": "Thrombotic thrombocytopenic purpura",
+  "region": "Whole Body",
+  "startMs": 21195700
+ },
+ {
+  "scene": 356,
+  "title": "Common variable immunodeficiency",
+  "region": "Whole Body",
+  "startMs": 21255700
+ },
+ {
+  "scene": 357,
+  "title": "Severe combined immunodeficiency",
+  "region": "Whole Body",
+  "startMs": 21315700
+ },
+ {
+  "scene": 358,
+  "title": "Chronic granulomatous disease",
+  "region": "Whole Body",
+  "startMs": 21375700
+ },
+ {
+  "scene": 359,
+  "title": "Sjögren disease",
+  "region": "Whole Body",
+  "startMs": 21435700
+ },
+ {
+  "scene": 360,
+  "title": "Granulomatosis with polyangiitis",
+  "region": "Whole Body",
+  "startMs": 21495700
+ },
+ {
+  "scene": 361,
+  "title": "Pertussis",
+  "region": "Neck and Throat",
+  "startMs": 21555700
+ },
+ {
+  "scene": 362,
+  "title": "Diphtheria",
+  "region": "Neck and Throat",
+  "startMs": 21615700
+ },
+ {
+  "scene": 363,
+  "title": "Tetanus",
+  "region": "Whole Body",
+  "startMs": 21675700
+ },
+ {
+  "scene": 364,
+  "title": "Measles",
+  "region": "Whole Body",
+  "startMs": 21735700
+ },
+ {
+  "scene": 365,
+  "title": "Mumps",
+  "region": "Face and Oral Cavity",
+  "startMs": 21795700
+ },
+ {
+  "scene": 366,
+  "title": "Rubella",
+  "region": "Whole Body",
+  "startMs": 21855700
+ },
+ {
+  "scene": 367,
+  "title": "Varicella",
+  "region": "Skin and Body Surface",
+  "startMs": 21915700
+ },
+ {
+  "scene": 368,
+  "title": "Herpes zoster",
+  "region": "Whole Body",
+  "startMs": 21975700
+ },
+ {
+  "scene": 369,
+  "title": "Herpes simplex infection",
+  "region": "Skin and Body Surface",
+  "startMs": 22035700
+ },
+ {
+  "scene": 370,
+  "title": "Rabies",
+  "region": "Head and Brain",
+  "startMs": 22095700
+ },
+ {
+  "scene": 371,
+  "title": "Poliomyelitis",
+  "region": "Back and Spine",
+  "startMs": 22155700
+ },
+ {
+  "scene": 372,
+  "title": "Respiratory syncytial virus infection",
+  "region": "Chest and Thorax",
+  "startMs": 22215700
+ },
+ {
+  "scene": 373,
+  "title": "Rotavirus infection",
+  "region": "Lower Abdomen",
+  "startMs": 22275700
+ },
+ {
+  "scene": 374,
+  "title": "Norovirus infection",
+  "region": "Lower Abdomen",
+  "startMs": 22335700
+ },
+ {
+  "scene": 375,
+  "title": "Hepatitis A",
+  "region": "Upper Abdomen",
+  "startMs": 22395700
+ },
+ {
+  "scene": 376,
+  "title": "Hepatitis E",
+  "region": "Upper Abdomen",
+  "startMs": 22455700
+ },
+ {
+  "scene": 377,
+  "title": "Infectious mononucleosis",
+  "region": "Whole Body",
+  "startMs": 22515700
+ },
+ {
+  "scene": 378,
+  "title": "Cytomegalovirus infection",
+  "region": "Whole Body",
+  "startMs": 22575700
+ },
+ {
+  "scene": 379,
+  "title": "Cholera",
+  "region": "Lower Abdomen",
+  "startMs": 22635700
+ },
+ {
+  "scene": 380,
+  "title": "Typhoid fever",
+  "region": "Lower Abdomen",
+  "startMs": 22695700
+ },
+ {
+  "scene": 381,
+  "title": "Nontyphoidal salmonellosis",
+  "region": "Lower Abdomen",
+  "startMs": 22755700
+ },
+ {
+  "scene": 382,
+  "title": "Shigellosis",
+  "region": "Lower Abdomen",
+  "startMs": 22815700
+ },
+ {
+  "scene": 383,
+  "title": "Campylobacter infection",
+  "region": "Lower Abdomen",
+  "startMs": 22875700
+ },
+ {
+  "scene": 384,
+  "title": "Listeriosis",
+  "region": "Whole Body",
+  "startMs": 22935700
+ },
+ {
+  "scene": 385,
+  "title": "Lyme disease",
+  "region": "Whole Body",
+  "startMs": 22995700
+ },
+ {
+  "scene": 386,
+  "title": "Histoplasmosis",
+  "region": "Chest and Thorax",
+  "startMs": 23055700
+ },
+ {
+  "scene": 387,
+  "title": "Coccidioidomycosis",
+  "region": "Chest and Thorax",
+  "startMs": 23115700
+ },
+ {
+  "scene": 388,
+  "title": "Blastomycosis",
+  "region": "Chest and Thorax",
+  "startMs": 23175700
+ },
+ {
+  "scene": 389,
+  "title": "Aspergillosis",
+  "region": "Chest and Thorax",
+  "startMs": 23235700
+ },
+ {
+  "scene": 390,
+  "title": "Cryptococcosis",
+  "region": "Head and Brain",
+  "startMs": 23295700
+ },
+ {
+  "scene": 391,
+  "title": "Pneumocystis pneumonia",
+  "region": "Chest and Thorax",
+  "startMs": 23355700
+ },
+ {
+  "scene": 392,
+  "title": "Invasive candidiasis",
+  "region": "Whole Body",
+  "startMs": 23415700
+ },
+ {
+  "scene": 393,
+  "title": "Mucormycosis",
+  "region": "Face and Oral Cavity",
+  "startMs": 23475700
+ },
+ {
+  "scene": 394,
+  "title": "Sporotrichosis",
+  "region": "Skin and Body Surface",
+  "startMs": 23535700
+ },
+ {
+  "scene": 395,
+  "title": "Giardiasis",
+  "region": "Lower Abdomen",
+  "startMs": 23595700
+ },
+ {
+  "scene": 396,
+  "title": "Amebiasis",
+  "region": "Lower Abdomen",
+  "startMs": 23655700
+ },
+ {
+  "scene": 397,
+  "title": "Cryptosporidiosis",
+  "region": "Lower Abdomen",
+  "startMs": 23715700
+ },
+ {
+  "scene": 398,
+  "title": "Toxoplasmosis",
+  "region": "Head and Brain",
+  "startMs": 23775700
+ },
+ {
+  "scene": 399,
+  "title": "Schistosomiasis",
+  "region": "Whole Body",
+  "startMs": 23835700
+ },
+ {
+  "scene": 400,
+  "title": "Ascariasis",
+  "region": "Lower Abdomen",
+  "startMs": 23895700
+ },
+ {
+  "scene": 401,
+  "title": "Hookworm infection",
+  "region": "Lower Abdomen",
+  "startMs": 23955700
+ },
+ {
+  "scene": 402,
+  "title": "Strongyloidiasis",
+  "region": "Lower Abdomen",
+  "startMs": 24015700
+ },
+ {
+  "scene": 403,
+  "title": "Enterobiasis",
+  "region": "Lower Abdomen",
+  "startMs": 24075700
+ },
+ {
+  "scene": 404,
+  "title": "Neurocysticercosis",
+  "region": "Head and Brain",
+  "startMs": 24135700
+ },
+ {
+  "scene": 405,
+  "title": "Cystic echinococcosis",
+  "region": "Upper Abdomen",
+  "startMs": 24195700
+ },
+ {
+  "scene": 406,
+  "title": "Leptospirosis",
+  "region": "Whole Body",
+  "startMs": 24255700
+ },
+ {
+  "scene": 407,
+  "title": "Brucellosis",
+  "region": "Whole Body",
+  "startMs": 24315700
+ },
+ {
+  "scene": 408,
+  "title": "Legionnaires disease",
+  "region": "Chest and Thorax",
+  "startMs": 24375700
+ },
+ {
+  "scene": 409,
+  "title": "Rocky Mountain spotted fever",
+  "region": "Whole Body",
+  "startMs": 24435700
+ },
+ {
+  "scene": 410,
+  "title": "Hansen disease",
+  "region": "Whole Body",
+  "startMs": 24495700
+ },
+ {
+  "scene": 411,
+  "title": "Marfan syndrome",
+  "region": "Whole Body",
+  "startMs": 24555700
+ },
+ {
+  "scene": 412,
+  "title": "Turner syndrome",
+  "region": "Whole Body",
+  "startMs": 24615700
+ },
+ {
+  "scene": 413,
+  "title": "Klinefelter syndrome",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 24675700
+ },
+ {
+  "scene": 414,
+  "title": "Edwards syndrome",
+  "region": "Whole Body",
+  "startMs": 24735700
+ },
+ {
+  "scene": 415,
+  "title": "Patau syndrome",
+  "region": "Whole Body",
+  "startMs": 24795700
+ },
+ {
+  "scene": 416,
+  "title": "Fragile X syndrome",
+  "region": "Head and Brain",
+  "startMs": 24855700
+ },
+ {
+  "scene": 417,
+  "title": "Prader-Willi syndrome",
+  "region": "Head and Brain",
+  "startMs": 24915700
+ },
+ {
+  "scene": 418,
+  "title": "Angelman syndrome",
+  "region": "Head and Brain",
+  "startMs": 24975700
+ },
+ {
+  "scene": 419,
+  "title": "Rett syndrome",
+  "region": "Head and Brain",
+  "startMs": 25035700
+ },
+ {
+  "scene": 420,
+  "title": "Noonan syndrome",
+  "region": "Whole Body",
+  "startMs": 25095700
+ },
+ {
+  "scene": 421,
+  "title": "22q11.2 deletion syndrome",
+  "region": "Whole Body",
+  "startMs": 25155700
+ },
+ {
+  "scene": 422,
+  "title": "Williams syndrome",
+  "region": "Whole Body",
+  "startMs": 25215700
+ },
+ {
+  "scene": 423,
+  "title": "Achondroplasia",
+  "region": "Whole Body",
+  "startMs": 25275700
+ },
+ {
+  "scene": 424,
+  "title": "Osteogenesis imperfecta",
+  "region": "Whole Body",
+  "startMs": 25335700
+ },
+ {
+  "scene": 425,
+  "title": "Classical Ehlers-Danlos syndrome",
+  "region": "Whole Body",
+  "startMs": 25395700
+ },
+ {
+  "scene": 426,
+  "title": "Phenylketonuria",
+  "region": "Upper Abdomen",
+  "startMs": 25455700
+ },
+ {
+  "scene": 427,
+  "title": "Classic galactosemia",
+  "region": "Upper Abdomen",
+  "startMs": 25515700
+ },
+ {
+  "scene": 428,
+  "title": "Maple syrup urine disease",
+  "region": "Whole Body",
+  "startMs": 25575700
+ },
+ {
+  "scene": 429,
+  "title": "Medium-chain acyl-CoA dehydrogenase deficiency",
+  "region": "Upper Abdomen",
+  "startMs": 25635700
+ },
+ {
+  "scene": 430,
+  "title": "Pompe disease",
+  "region": "Whole Body",
+  "startMs": 25695700
+ },
+ {
+  "scene": 431,
+  "title": "Gaucher disease",
+  "region": "Whole Body",
+  "startMs": 25755700
+ },
+ {
+  "scene": 432,
+  "title": "Fabry disease",
+  "region": "Whole Body",
+  "startMs": 25815700
+ },
+ {
+  "scene": 433,
+  "title": "Tay-Sachs disease",
+  "region": "Head and Brain",
+  "startMs": 25875700
+ },
+ {
+  "scene": 434,
+  "title": "Spinal muscular atrophy",
+  "region": "Back and Spine",
+  "startMs": 25935700
+ },
+ {
+  "scene": 435,
+  "title": "Alpha-1 antitrypsin deficiency",
+  "region": "Whole Body",
+  "startMs": 25995700
+ },
+ {
+  "scene": 436,
+  "title": "Atrial septal defect",
+  "region": "Chest and Thorax",
+  "startMs": 26055700
+ },
+ {
+  "scene": 437,
+  "title": "Ventricular septal defect",
+  "region": "Chest and Thorax",
+  "startMs": 26115700
+ },
+ {
+  "scene": 438,
+  "title": "Atrioventricular septal defect",
+  "region": "Chest and Thorax",
+  "startMs": 26175700
+ },
+ {
+  "scene": 439,
+  "title": "Tetralogy of Fallot",
+  "region": "Chest and Thorax",
+  "startMs": 26235700
+ },
+ {
+  "scene": 440,
+  "title": "Dextro-transposition of the great arteries",
+  "region": "Chest and Thorax",
+  "startMs": 26295700
+ },
+ {
+  "scene": 441,
+  "title": "Coarctation of the aorta",
+  "region": "Whole Body",
+  "startMs": 26355700
+ },
+ {
+  "scene": 442,
+  "title": "Hypoplastic left heart syndrome",
+  "region": "Chest and Thorax",
+  "startMs": 26415700
+ },
+ {
+  "scene": 443,
+  "title": "Ebstein anomaly",
+  "region": "Chest and Thorax",
+  "startMs": 26475700
+ },
+ {
+  "scene": 444,
+  "title": "Pulmonary atresia",
+  "region": "Chest and Thorax",
+  "startMs": 26535700
+ },
+ {
+  "scene": 445,
+  "title": "Tricuspid atresia",
+  "region": "Chest and Thorax",
+  "startMs": 26595700
+ },
+ {
+  "scene": 446,
+  "title": "Truncus arteriosus",
+  "region": "Chest and Thorax",
+  "startMs": 26655700
+ },
+ {
+  "scene": 447,
+  "title": "Total anomalous pulmonary venous return",
+  "region": "Chest and Thorax",
+  "startMs": 26715700
+ },
+ {
+  "scene": 448,
+  "title": "Patent ductus arteriosus",
+  "region": "Chest and Thorax",
+  "startMs": 26775700
+ },
+ {
+  "scene": 449,
+  "title": "Spina bifida",
+  "region": "Back and Spine",
+  "startMs": 26835700
+ },
+ {
+  "scene": 450,
+  "title": "Anencephaly",
+  "region": "Head and Brain",
+  "startMs": 26895700
+ },
+ {
+  "scene": 451,
+  "title": "Encephalocele",
+  "region": "Head and Brain",
+  "startMs": 26955700
+ },
+ {
+  "scene": 452,
+  "title": "Craniosynostosis",
+  "region": "Whole Body",
+  "startMs": 27015700
+ },
+ {
+  "scene": 453,
+  "title": "Congenital microcephaly",
+  "region": "Head and Brain",
+  "startMs": 27075700
+ },
+ {
+  "scene": 454,
+  "title": "Congenital diaphragmatic hernia",
+  "region": "Chest and Thorax",
+  "startMs": 27135700
+ },
+ {
+  "scene": 455,
+  "title": "Gastroschisis",
+  "region": "Lower Abdomen",
+  "startMs": 27195700
+ },
+ {
+  "scene": 456,
+  "title": "Omphalocele",
+  "region": "Lower Abdomen",
+  "startMs": 27255700
+ },
+ {
+  "scene": 457,
+  "title": "Esophageal atresia",
+  "region": "Chest and Thorax",
+  "startMs": 27315700
+ },
+ {
+  "scene": 458,
+  "title": "Hirschsprung disease",
+  "region": "Lower Abdomen",
+  "startMs": 27375700
+ },
+ {
+  "scene": 459,
+  "title": "Hypospadias",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 27435700
+ },
+ {
+  "scene": 460,
+  "title": "Congenital clubfoot",
+  "region": "Lower Limbs",
+  "startMs": 27495700
+ },
+ {
+  "scene": 461,
+  "title": "Friedreich ataxia",
+  "region": "Head and Brain",
+  "startMs": 27555700
+ },
+ {
+  "scene": 462,
+  "title": "Spinocerebellar ataxia type 1",
+  "region": "Head and Brain",
+  "startMs": 27615700
+ },
+ {
+  "scene": 463,
+  "title": "Spinocerebellar ataxia type 3",
+  "region": "Head and Brain",
+  "startMs": 27675700
+ },
+ {
+  "scene": 464,
+  "title": "Progressive supranuclear palsy",
+  "region": "Head and Brain",
+  "startMs": 27735700
+ },
+ {
+  "scene": 465,
+  "title": "Multiple system atrophy",
+  "region": "Head and Brain",
+  "startMs": 27795700
+ },
+ {
+  "scene": 466,
+  "title": "Corticobasal syndrome",
+  "region": "Head and Brain",
+  "startMs": 27855700
+ },
+ {
+  "scene": 467,
+  "title": "Pantothenate kinase-associated neurodegeneration",
+  "region": "Head and Brain",
+  "startMs": 27915700
+ },
+ {
+  "scene": 468,
+  "title": "Tourette syndrome",
+  "region": "Head and Brain",
+  "startMs": 27975700
+ },
+ {
+  "scene": 469,
+  "title": "Functional neurological disorder",
+  "region": "Head and Brain",
+  "startMs": 28035700
+ },
+ {
+  "scene": 470,
+  "title": "Cerebral palsy",
+  "region": "Head and Brain",
+  "startMs": 28095700
+ },
+ {
+  "scene": 471,
+  "title": "Traumatic brain injury",
+  "region": "Head and Brain",
+  "startMs": 28155700
+ },
+ {
+  "scene": 472,
+  "title": "Concussion",
+  "region": "Head and Brain",
+  "startMs": 28215700
+ },
+ {
+  "scene": 473,
+  "title": "Subarachnoid hemorrhage",
+  "region": "Head and Brain",
+  "startMs": 28275700
+ },
+ {
+  "scene": 474,
+  "title": "Unruptured intracranial aneurysm",
+  "region": "Head and Brain",
+  "startMs": 28335700
+ },
+ {
+  "scene": 475,
+  "title": "Cerebral venous sinus thrombosis",
+  "region": "Head and Brain",
+  "startMs": 28395700
+ },
+ {
+  "scene": 476,
+  "title": "Normal pressure hydrocephalus",
+  "region": "Head and Brain",
+  "startMs": 28455700
+ },
+ {
+  "scene": 477,
+  "title": "Idiopathic intracranial hypertension",
+  "region": "Head and Brain",
+  "startMs": 28515700
+ },
+ {
+  "scene": 478,
+  "title": "Hereditary spastic paraplegia",
+  "region": "Back and Spine",
+  "startMs": 28575700
+ },
+ {
+  "scene": 479,
+  "title": "Primary lateral sclerosis",
+  "region": "Back and Spine",
+  "startMs": 28635700
+ },
+ {
+  "scene": 480,
+  "title": "Small fiber neuropathy",
+  "region": "Whole Body",
+  "startMs": 28695700
+ },
+ {
+  "scene": 481,
+  "title": "Multifocal motor neuropathy",
+  "region": "Whole Body",
+  "startMs": 28755700
+ },
+ {
+  "scene": 482,
+  "title": "Cubital tunnel syndrome",
+  "region": "Upper Limbs",
+  "startMs": 28815700
+ },
+ {
+  "scene": 483,
+  "title": "Meralgia paresthetica",
+  "region": "Whole Body",
+  "startMs": 28875700
+ },
+ {
+  "scene": 484,
+  "title": "Tarsal tunnel syndrome",
+  "region": "Whole Body",
+  "startMs": 28935700
+ },
+ {
+  "scene": 485,
+  "title": "Lambert-Eaton myasthenic syndrome",
+  "region": "Whole Body",
+  "startMs": 28995700
+ },
+ {
+  "scene": 486,
+  "title": "Myopia",
+  "region": "Eyes",
+  "startMs": 29055700
+ },
+ {
+  "scene": 487,
+  "title": "Hyperopia",
+  "region": "Eyes",
+  "startMs": 29115700
+ },
+ {
+  "scene": 488,
+  "title": "Astigmatism",
+  "region": "Eyes",
+  "startMs": 29175700
+ },
+ {
+  "scene": 489,
+  "title": "Presbyopia",
+  "region": "Eyes",
+  "startMs": 29235700
+ },
+ {
+  "scene": 490,
+  "title": "Macular hole",
+  "region": "Eyes",
+  "startMs": 29295700
+ },
+ {
+  "scene": 491,
+  "title": "Epiretinal membrane",
+  "region": "Eyes",
+  "startMs": 29355700
+ },
+ {
+  "scene": 492,
+  "title": "Central serous chorioretinopathy",
+  "region": "Eyes",
+  "startMs": 29415700
+ },
+ {
+  "scene": 493,
+  "title": "Central retinal artery occlusion",
+  "region": "Eyes",
+  "startMs": 29475700
+ },
+ {
+  "scene": 494,
+  "title": "Retinoblastoma",
+  "region": "Eyes",
+  "startMs": 29535700
+ },
+ {
+  "scene": 495,
+  "title": "Fuchs endothelial corneal dystrophy",
+  "region": "Eyes",
+  "startMs": 29595700
+ },
+ {
+  "scene": 496,
+  "title": "Scleritis",
+  "region": "Eyes",
+  "startMs": 29655700
+ },
+ {
+  "scene": 497,
+  "title": "Dacryocystitis",
+  "region": "Eyes",
+  "startMs": 29715700
+ },
+ {
+  "scene": 498,
+  "title": "Mastoiditis",
+  "region": "Ears",
+  "startMs": 29775700
+ },
+ {
+  "scene": 499,
+  "title": "Cerumen impaction",
+  "region": "Ears",
+  "startMs": 29835700
+ },
+ {
+  "scene": 500,
+  "title": "Labyrinthitis",
+  "region": "Ears",
+  "startMs": 29895700
+ },
+ {
+  "scene": 501,
+  "title": "Sudden sensorineural hearing loss",
+  "region": "Ears",
+  "startMs": 29955700
+ },
+ {
+  "scene": 502,
+  "title": "Noise-induced hearing loss",
+  "region": "Ears",
+  "startMs": 30015700
+ },
+ {
+  "scene": 503,
+  "title": "Eustachian tube dysfunction",
+  "region": "Ears",
+  "startMs": 30075700
+ },
+ {
+  "scene": 504,
+  "title": "Recurrent epistaxis",
+  "region": "Face and Oral Cavity",
+  "startMs": 30135700
+ },
+ {
+  "scene": 505,
+  "title": "Epiglottitis",
+  "region": "Neck and Throat",
+  "startMs": 30195700
+ },
+ {
+  "scene": 506,
+  "title": "Vocal fold nodules",
+  "region": "Neck and Throat",
+  "startMs": 30255700
+ },
+ {
+  "scene": 507,
+  "title": "Dental caries",
+  "region": "Face and Oral Cavity",
+  "startMs": 30315700
+ },
+ {
+  "scene": 508,
+  "title": "Gingivitis",
+  "region": "Face and Oral Cavity",
+  "startMs": 30375700
+ },
+ {
+  "scene": 509,
+  "title": "Periapical dental abscess",
+  "region": "Face and Oral Cavity",
+  "startMs": 30435700
+ },
+ {
+  "scene": 510,
+  "title": "Oral leukoplakia",
+  "region": "Face and Oral Cavity",
+  "startMs": 30495700
+ },
+ {
+  "scene": 511,
+  "title": "Mitral valve prolapse",
+  "region": "Chest and Thorax",
+  "startMs": 30555700
+ },
+ {
+  "scene": 512,
+  "title": "Bicuspid aortic valve",
+  "region": "Chest and Thorax",
+  "startMs": 30615700
+ },
+ {
+  "scene": 513,
+  "title": "Tricuspid regurgitation",
+  "region": "Chest and Thorax",
+  "startMs": 30675700
+ },
+ {
+  "scene": 514,
+  "title": "Tricuspid stenosis",
+  "region": "Chest and Thorax",
+  "startMs": 30735700
+ },
+ {
+  "scene": 515,
+  "title": "Pulmonary valve stenosis",
+  "region": "Chest and Thorax",
+  "startMs": 30795700
+ },
+ {
+  "scene": 516,
+  "title": "Pulmonary valve regurgitation",
+  "region": "Chest and Thorax",
+  "startMs": 30855700
+ },
+ {
+  "scene": 517,
+  "title": "Sinus node dysfunction",
+  "region": "Chest and Thorax",
+  "startMs": 30915700
+ },
+ {
+  "scene": 518,
+  "title": "Wolff-Parkinson-White syndrome",
+  "region": "Chest and Thorax",
+  "startMs": 30975700
+ },
+ {
+  "scene": 519,
+  "title": "Brugada syndrome",
+  "region": "Chest and Thorax",
+  "startMs": 31035700
+ },
+ {
+  "scene": 520,
+  "title": "Ventricular fibrillation",
+  "region": "Chest and Thorax",
+  "startMs": 31095700
+ },
+ {
+  "scene": 521,
+  "title": "Arrhythmogenic cardiomyopathy",
+  "region": "Chest and Thorax",
+  "startMs": 31155700
+ },
+ {
+  "scene": 522,
+  "title": "Takotsubo syndrome",
+  "region": "Chest and Thorax",
+  "startMs": 31215700
+ },
+ {
+  "scene": 523,
+  "title": "Constrictive pericarditis",
+  "region": "Chest and Thorax",
+  "startMs": 31275700
+ },
+ {
+  "scene": 524,
+  "title": "Cardiac myxoma",
+  "region": "Chest and Thorax",
+  "startMs": 31335700
+ },
+ {
+  "scene": 525,
+  "title": "Vasospastic angina",
+  "region": "Whole Body",
+  "startMs": 31395700
+ },
+ {
+  "scene": 526,
+  "title": "Spontaneous coronary artery dissection",
+  "region": "Whole Body",
+  "startMs": 31455700
+ },
+ {
+  "scene": 527,
+  "title": "Carotid artery stenosis",
+  "region": "Whole Body",
+  "startMs": 31515700
+ },
+ {
+  "scene": 528,
+  "title": "Renal artery stenosis",
+  "region": "Whole Body",
+  "startMs": 31575700
+ },
+ {
+  "scene": 529,
+  "title": "Fibromuscular dysplasia",
+  "region": "Whole Body",
+  "startMs": 31635700
+ },
+ {
+  "scene": 530,
+  "title": "Thromboangiitis obliterans",
+  "region": "Whole Body",
+  "startMs": 31695700
+ },
+ {
+  "scene": 531,
+  "title": "Giant cell arteritis",
+  "region": "Whole Body",
+  "startMs": 31755700
+ },
+ {
+  "scene": 532,
+  "title": "Polyarteritis nodosa",
+  "region": "Whole Body",
+  "startMs": 31815700
+ },
+ {
+  "scene": 533,
+  "title": "Kawasaki disease",
+  "region": "Whole Body",
+  "startMs": 31875700
+ },
+ {
+  "scene": 534,
+  "title": "Superficial venous thrombosis",
+  "region": "Whole Body",
+  "startMs": 31935700
+ },
+ {
+  "scene": 535,
+  "title": "Budd-Chiari syndrome",
+  "region": "Whole Body",
+  "startMs": 31995700
+ },
+ {
+  "scene": 536,
+  "title": "Atelectasis",
+  "region": "Chest and Thorax",
+  "startMs": 32055700
+ },
+ {
+  "scene": 537,
+  "title": "Pulmonary alveolar proteinosis",
+  "region": "Chest and Thorax",
+  "startMs": 32115700
+ },
+ {
+  "scene": 538,
+  "title": "Idiopathic pulmonary fibrosis",
+  "region": "Chest and Thorax",
+  "startMs": 32175700
+ },
+ {
+  "scene": 539,
+  "title": "Cryptogenic organizing pneumonia",
+  "region": "Chest and Thorax",
+  "startMs": 32235700
+ },
+ {
+  "scene": 540,
+  "title": "Nonspecific interstitial pneumonia",
+  "region": "Chest and Thorax",
+  "startMs": 32295700
+ },
+ {
+  "scene": 541,
+  "title": "Acute eosinophilic pneumonia",
+  "region": "Chest and Thorax",
+  "startMs": 32355700
+ },
+ {
+  "scene": 542,
+  "title": "Chronic eosinophilic pneumonia",
+  "region": "Chest and Thorax",
+  "startMs": 32415700
+ },
+ {
+  "scene": 543,
+  "title": "Allergic bronchopulmonary aspergillosis",
+  "region": "Chest and Thorax",
+  "startMs": 32475700
+ },
+ {
+  "scene": 544,
+  "title": "Constrictive bronchiolitis",
+  "region": "Chest and Thorax",
+  "startMs": 32535700
+ },
+ {
+  "scene": 545,
+  "title": "Acute bronchiolitis",
+  "region": "Chest and Thorax",
+  "startMs": 32595700
+ },
+ {
+  "scene": 546,
+  "title": "Tracheomalacia",
+  "region": "Neck and Throat",
+  "startMs": 32655700
+ },
+ {
+  "scene": 547,
+  "title": "Tracheal stenosis",
+  "region": "Neck and Throat",
+  "startMs": 32715700
+ },
+ {
+  "scene": 548,
+  "title": "Inducible laryngeal obstruction",
+  "region": "Neck and Throat",
+  "startMs": 32775700
+ },
+ {
+  "scene": 549,
+  "title": "Pleuritis",
+  "region": "Chest and Thorax",
+  "startMs": 32835700
+ },
+ {
+  "scene": 550,
+  "title": "Hemothorax",
+  "region": "Chest and Thorax",
+  "startMs": 32895700
+ },
+ {
+  "scene": 551,
+  "title": "Chylothorax",
+  "region": "Chest and Thorax",
+  "startMs": 32955700
+ },
+ {
+  "scene": 552,
+  "title": "Malignant pleural mesothelioma",
+  "region": "Chest and Thorax",
+  "startMs": 33015700
+ },
+ {
+  "scene": 553,
+  "title": "Lymphangioleiomyomatosis",
+  "region": "Chest and Thorax",
+  "startMs": 33075700
+ },
+ {
+  "scene": 554,
+  "title": "Pulmonary Langerhans cell histiocytosis",
+  "region": "Chest and Thorax",
+  "startMs": 33135700
+ },
+ {
+  "scene": 555,
+  "title": "Coal workers pneumoconiosis",
+  "region": "Chest and Thorax",
+  "startMs": 33195700
+ },
+ {
+  "scene": 556,
+  "title": "Chronic beryllium disease",
+  "region": "Chest and Thorax",
+  "startMs": 33255700
+ },
+ {
+  "scene": 557,
+  "title": "Pulmonary edema",
+  "region": "Chest and Thorax",
+  "startMs": 33315700
+ },
+ {
+  "scene": 558,
+  "title": "Diaphragmatic paralysis",
+  "region": "Chest and Thorax",
+  "startMs": 33375700
+ },
+ {
+  "scene": 559,
+  "title": "Acute respiratory failure",
+  "region": "Chest and Thorax",
+  "startMs": 33435700
+ },
+ {
+  "scene": 560,
+  "title": "Central sleep apnea",
+  "region": "Head and Brain",
+  "startMs": 33495700
+ },
+ {
+  "scene": 561,
+  "title": "Distal esophageal spasm",
+  "region": "Chest and Thorax",
+  "startMs": 33555700
+ },
+ {
+  "scene": 562,
+  "title": "Zenker diverticulum",
+  "region": "Chest and Thorax",
+  "startMs": 33615700
+ },
+ {
+  "scene": 563,
+  "title": "Schatzki ring",
+  "region": "Chest and Thorax",
+  "startMs": 33675700
+ },
+ {
+  "scene": 564,
+  "title": "Peptic esophageal stricture",
+  "region": "Chest and Thorax",
+  "startMs": 33735700
+ },
+ {
+  "scene": 565,
+  "title": "Mallory-Weiss tear",
+  "region": "Chest and Thorax",
+  "startMs": 33795700
+ },
+ {
+  "scene": 566,
+  "title": "Boerhaave syndrome",
+  "region": "Chest and Thorax",
+  "startMs": 33855700
+ },
+ {
+  "scene": 567,
+  "title": "Hiatal hernia",
+  "region": "Upper Abdomen",
+  "startMs": 33915700
+ },
+ {
+  "scene": 568,
+  "title": "Dumping syndrome",
+  "region": "Upper Abdomen",
+  "startMs": 33975700
+ },
+ {
+  "scene": 569,
+  "title": "Menetrier disease",
+  "region": "Upper Abdomen",
+  "startMs": 34035700
+ },
+ {
+  "scene": 570,
+  "title": "Gastric gastrointestinal stromal tumor",
+  "region": "Upper Abdomen",
+  "startMs": 34095700
+ },
+ {
+  "scene": 571,
+  "title": "Lactose intolerance",
+  "region": "Lower Abdomen",
+  "startMs": 34155700
+ },
+ {
+  "scene": 572,
+  "title": "Short bowel syndrome",
+  "region": "Lower Abdomen",
+  "startMs": 34215700
+ },
+ {
+  "scene": 573,
+  "title": "Chronic intestinal pseudo-obstruction",
+  "region": "Lower Abdomen",
+  "startMs": 34275700
+ },
+ {
+  "scene": 574,
+  "title": "Intestinal lymphangiectasia",
+  "region": "Lower Abdomen",
+  "startMs": 34335700
+ },
+ {
+  "scene": 575,
+  "title": "Whipple disease",
+  "region": "Lower Abdomen",
+  "startMs": 34395700
+ },
+ {
+  "scene": 576,
+  "title": "Meckel diverticulum",
+  "region": "Lower Abdomen",
+  "startMs": 34455700
+ },
+ {
+  "scene": 577,
+  "title": "Intussusception",
+  "region": "Lower Abdomen",
+  "startMs": 34515700
+ },
+ {
+  "scene": 578,
+  "title": "Midgut volvulus",
+  "region": "Lower Abdomen",
+  "startMs": 34575700
+ },
+ {
+  "scene": 579,
+  "title": "Acute mesenteric ischemia",
+  "region": "Lower Abdomen",
+  "startMs": 34635700
+ },
+ {
+  "scene": 580,
+  "title": "Ischemic colitis",
+  "region": "Lower Abdomen",
+  "startMs": 34695700
+ },
+ {
+  "scene": 581,
+  "title": "Diverticulosis",
+  "region": "Lower Abdomen",
+  "startMs": 34755700
+ },
+ {
+  "scene": 582,
+  "title": "Colorectal adenoma",
+  "region": "Lower Abdomen",
+  "startMs": 34815700
+ },
+ {
+  "scene": 583,
+  "title": "Acute colonic pseudo-obstruction",
+  "region": "Lower Abdomen",
+  "startMs": 34875700
+ },
+ {
+  "scene": 584,
+  "title": "Proctitis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 34935700
+ },
+ {
+  "scene": 585,
+  "title": "Anal fistula",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 34995700
+ },
+ {
+  "scene": 586,
+  "title": "Drug-induced liver injury",
+  "region": "Upper Abdomen",
+  "startMs": 35055700
+ },
+ {
+  "scene": 587,
+  "title": "Acute liver failure",
+  "region": "Upper Abdomen",
+  "startMs": 35115700
+ },
+ {
+  "scene": 588,
+  "title": "Portal hypertension",
+  "region": "Upper Abdomen",
+  "startMs": 35175700
+ },
+ {
+  "scene": 589,
+  "title": "Hepatic encephalopathy",
+  "region": "Upper Abdomen",
+  "startMs": 35235700
+ },
+ {
+  "scene": 590,
+  "title": "Sinusoidal obstruction syndrome",
+  "region": "Upper Abdomen",
+  "startMs": 35295700
+ },
+ {
+  "scene": 591,
+  "title": "Ischemic hepatitis",
+  "region": "Upper Abdomen",
+  "startMs": 35355700
+ },
+ {
+  "scene": 592,
+  "title": "Pyogenic liver abscess",
+  "region": "Upper Abdomen",
+  "startMs": 35415700
+ },
+ {
+  "scene": 593,
+  "title": "Hepatic hemangioma",
+  "region": "Upper Abdomen",
+  "startMs": 35475700
+ },
+ {
+  "scene": 594,
+  "title": "Focal nodular hyperplasia",
+  "region": "Upper Abdomen",
+  "startMs": 35535700
+ },
+ {
+  "scene": 595,
+  "title": "Hepatocellular adenoma",
+  "region": "Upper Abdomen",
+  "startMs": 35595700
+ },
+ {
+  "scene": 596,
+  "title": "Hepatoblastoma",
+  "region": "Upper Abdomen",
+  "startMs": 35655700
+ },
+ {
+  "scene": 597,
+  "title": "Gilbert syndrome",
+  "region": "Upper Abdomen",
+  "startMs": 35715700
+ },
+ {
+  "scene": 598,
+  "title": "Crigler-Najjar syndrome",
+  "region": "Upper Abdomen",
+  "startMs": 35775700
+ },
+ {
+  "scene": 599,
+  "title": "Biliary atresia",
+  "region": "Upper Abdomen",
+  "startMs": 35835700
+ },
+ {
+  "scene": 600,
+  "title": "Choledochal cyst",
+  "region": "Upper Abdomen",
+  "startMs": 35895700
+ },
+ {
+  "scene": 601,
+  "title": "Caroli disease",
+  "region": "Upper Abdomen",
+  "startMs": 35955700
+ },
+ {
+  "scene": 602,
+  "title": "Choledocholithiasis",
+  "region": "Upper Abdomen",
+  "startMs": 36015700
+ },
+ {
+  "scene": 603,
+  "title": "Cholangiocarcinoma",
+  "region": "Upper Abdomen",
+  "startMs": 36075700
+ },
+ {
+  "scene": 604,
+  "title": "Gallbladder cancer",
+  "region": "Upper Abdomen",
+  "startMs": 36135700
+ },
+ {
+  "scene": 605,
+  "title": "Gallbladder adenomyomatosis",
+  "region": "Upper Abdomen",
+  "startMs": 36195700
+ },
+ {
+  "scene": 606,
+  "title": "Gallbladder polyps",
+  "region": "Upper Abdomen",
+  "startMs": 36255700
+ },
+ {
+  "scene": 607,
+  "title": "Autoimmune pancreatitis",
+  "region": "Upper Abdomen",
+  "startMs": 36315700
+ },
+ {
+  "scene": 608,
+  "title": "Exocrine pancreatic insufficiency",
+  "region": "Upper Abdomen",
+  "startMs": 36375700
+ },
+ {
+  "scene": 609,
+  "title": "Intraductal papillary mucinous neoplasm",
+  "region": "Upper Abdomen",
+  "startMs": 36435700
+ },
+ {
+  "scene": 610,
+  "title": "Pancreas divisum",
+  "region": "Upper Abdomen",
+  "startMs": 36495700
+ },
+ {
+  "scene": 611,
+  "title": "Lupus nephritis",
+  "region": "Upper Abdomen",
+  "startMs": 36555700
+ },
+ {
+  "scene": 612,
+  "title": "Focal segmental glomerulosclerosis",
+  "region": "Upper Abdomen",
+  "startMs": 36615700
+ },
+ {
+  "scene": 613,
+  "title": "Anti-glomerular basement membrane disease",
+  "region": "Upper Abdomen",
+  "startMs": 36675700
+ },
+ {
+  "scene": 614,
+  "title": "C3 glomerulopathy",
+  "region": "Upper Abdomen",
+  "startMs": 36735700
+ },
+ {
+  "scene": 615,
+  "title": "Poststreptococcal glomerulonephritis",
+  "region": "Upper Abdomen",
+  "startMs": 36795700
+ },
+ {
+  "scene": 616,
+  "title": "Diabetic kidney disease",
+  "region": "Upper Abdomen",
+  "startMs": 36855700
+ },
+ {
+  "scene": 617,
+  "title": "Hypertensive nephrosclerosis",
+  "region": "Upper Abdomen",
+  "startMs": 36915700
+ },
+ {
+  "scene": 618,
+  "title": "Acute tubular injury",
+  "region": "Upper Abdomen",
+  "startMs": 36975700
+ },
+ {
+  "scene": 619,
+  "title": "Acute interstitial nephritis",
+  "region": "Upper Abdomen",
+  "startMs": 37035700
+ },
+ {
+  "scene": 620,
+  "title": "Renal tubular acidosis",
+  "region": "Upper Abdomen",
+  "startMs": 37095700
+ },
+ {
+  "scene": 621,
+  "title": "Fanconi syndrome",
+  "region": "Upper Abdomen",
+  "startMs": 37155700
+ },
+ {
+  "scene": 622,
+  "title": "Bartter syndrome",
+  "region": "Upper Abdomen",
+  "startMs": 37215700
+ },
+ {
+  "scene": 623,
+  "title": "Gitelman syndrome",
+  "region": "Upper Abdomen",
+  "startMs": 37275700
+ },
+ {
+  "scene": 624,
+  "title": "Medullary sponge kidney",
+  "region": "Upper Abdomen",
+  "startMs": 37335700
+ },
+ {
+  "scene": 625,
+  "title": "Renal papillary necrosis",
+  "region": "Upper Abdomen",
+  "startMs": 37395700
+ },
+ {
+  "scene": 626,
+  "title": "Renal angiomyolipoma",
+  "region": "Upper Abdomen",
+  "startMs": 37455700
+ },
+ {
+  "scene": 627,
+  "title": "Wilms tumor",
+  "region": "Upper Abdomen",
+  "startMs": 37515700
+ },
+ {
+  "scene": 628,
+  "title": "Renal infarction",
+  "region": "Upper Abdomen",
+  "startMs": 37575700
+ },
+ {
+  "scene": 629,
+  "title": "Vesicoureteral reflux",
+  "region": "Lower Abdomen",
+  "startMs": 37635700
+ },
+ {
+  "scene": 630,
+  "title": "Ureteropelvic junction obstruction",
+  "region": "Lower Abdomen",
+  "startMs": 37695700
+ },
+ {
+  "scene": 631,
+  "title": "Ureterocele",
+  "region": "Lower Abdomen",
+  "startMs": 37755700
+ },
+ {
+  "scene": 632,
+  "title": "Neurogenic bladder",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 37815700
+ },
+ {
+  "scene": 633,
+  "title": "Urinary retention",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 37875700
+ },
+ {
+  "scene": 634,
+  "title": "Stress urinary incontinence",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 37935700
+ },
+ {
+  "scene": 635,
+  "title": "Bladder stones",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 37995700
+ },
+ {
+  "scene": 636,
+  "title": "Femoral neck fracture",
+  "region": "Whole Body",
+  "startMs": 38055700
+ },
+ {
+  "scene": 637,
+  "title": "Distal radius fracture",
+  "region": "Upper Limbs",
+  "startMs": 38115700
+ },
+ {
+  "scene": 638,
+  "title": "Vertebral compression fracture",
+  "region": "Whole Body",
+  "startMs": 38175700
+ },
+ {
+  "scene": 639,
+  "title": "Stress fracture",
+  "region": "Whole Body",
+  "startMs": 38235700
+ },
+ {
+  "scene": 640,
+  "title": "Fracture nonunion",
+  "region": "Whole Body",
+  "startMs": 38295700
+ },
+ {
+  "scene": 641,
+  "title": "Fibrous dysplasia",
+  "region": "Whole Body",
+  "startMs": 38355700
+ },
+ {
+  "scene": 642,
+  "title": "Osteochondroma",
+  "region": "Whole Body",
+  "startMs": 38415700
+ },
+ {
+  "scene": 643,
+  "title": "Giant cell tumor of bone",
+  "region": "Whole Body",
+  "startMs": 38475700
+ },
+ {
+  "scene": 644,
+  "title": "Developmental dysplasia of the hip",
+  "region": "Whole Body",
+  "startMs": 38535700
+ },
+ {
+  "scene": 645,
+  "title": "Slipped capital femoral epiphysis",
+  "region": "Whole Body",
+  "startMs": 38595700
+ },
+ {
+  "scene": 646,
+  "title": "Patellofemoral pain syndrome",
+  "region": "Whole Body",
+  "startMs": 38655700
+ },
+ {
+  "scene": 647,
+  "title": "Meniscal tear",
+  "region": "Whole Body",
+  "startMs": 38715700
+ },
+ {
+  "scene": 648,
+  "title": "Anterior cruciate ligament tear",
+  "region": "Whole Body",
+  "startMs": 38775700
+ },
+ {
+  "scene": 649,
+  "title": "Posterior cruciate ligament tear",
+  "region": "Whole Body",
+  "startMs": 38835700
+ },
+ {
+  "scene": 650,
+  "title": "Medial collateral ligament sprain",
+  "region": "Whole Body",
+  "startMs": 38895700
+ },
+ {
+  "scene": 651,
+  "title": "Shoulder dislocation",
+  "region": "Upper Limbs",
+  "startMs": 38955700
+ },
+ {
+  "scene": 652,
+  "title": "Acromioclavicular joint separation",
+  "region": "Whole Body",
+  "startMs": 39015700
+ },
+ {
+  "scene": 653,
+  "title": "Superior labral anterior-to-posterior tear",
+  "region": "Whole Body",
+  "startMs": 39075700
+ },
+ {
+  "scene": 654,
+  "title": "Achilles tendon rupture",
+  "region": "Whole Body",
+  "startMs": 39135700
+ },
+ {
+  "scene": 655,
+  "title": "De Quervain tenosynovitis",
+  "region": "Upper Limbs",
+  "startMs": 39195700
+ },
+ {
+  "scene": 656,
+  "title": "Lateral epicondylalgia",
+  "region": "Upper Limbs",
+  "startMs": 39255700
+ },
+ {
+  "scene": 657,
+  "title": "Hallux valgus",
+  "region": "Lower Limbs",
+  "startMs": 39315700
+ },
+ {
+  "scene": 658,
+  "title": "Hammer toe",
+  "region": "Lower Limbs",
+  "startMs": 39375700
+ },
+ {
+  "scene": 659,
+  "title": "Acute compartment syndrome",
+  "region": "Whole Body",
+  "startMs": 39435700
+ },
+ {
+  "scene": 660,
+  "title": "Rhabdomyolysis",
+  "region": "Whole Body",
+  "startMs": 39495700
+ },
+ {
+  "scene": 661,
+  "title": "Pityriasis rosea",
+  "region": "Skin and Body Surface",
+  "startMs": 39555700
+ },
+ {
+  "scene": 662,
+  "title": "Keratosis pilaris",
+  "region": "Skin and Body Surface",
+  "startMs": 39615700
+ },
+ {
+  "scene": 663,
+  "title": "Ichthyosis vulgaris",
+  "region": "Skin and Body Surface",
+  "startMs": 39675700
+ },
+ {
+  "scene": 664,
+  "title": "Pityriasis rubra pilaris",
+  "region": "Skin and Body Surface",
+  "startMs": 39735700
+ },
+ {
+  "scene": 665,
+  "title": "Pityriasis alba",
+  "region": "Skin and Body Surface",
+  "startMs": 39795700
+ },
+ {
+  "scene": 666,
+  "title": "Morphea",
+  "region": "Skin and Body Surface",
+  "startMs": 39855700
+ },
+ {
+  "scene": 667,
+  "title": "Granuloma annulare",
+  "region": "Skin and Body Surface",
+  "startMs": 39915700
+ },
+ {
+  "scene": 668,
+  "title": "Necrobiosis lipoidica",
+  "region": "Skin and Body Surface",
+  "startMs": 39975700
+ },
+ {
+  "scene": 669,
+  "title": "Erythema nodosum",
+  "region": "Skin and Body Surface",
+  "startMs": 40035700
+ },
+ {
+  "scene": 670,
+  "title": "Sweet syndrome",
+  "region": "Skin and Body Surface",
+  "startMs": 40095700
+ },
+ {
+  "scene": 671,
+  "title": "Pyoderma gangrenosum",
+  "region": "Skin and Body Surface",
+  "startMs": 40155700
+ },
+ {
+  "scene": 672,
+  "title": "Erythema multiforme",
+  "region": "Skin and Body Surface",
+  "startMs": 40215700
+ },
+ {
+  "scene": 673,
+  "title": "Stevens-Johnson syndrome",
+  "region": "Skin and Body Surface",
+  "startMs": 40275700
+ },
+ {
+  "scene": 674,
+  "title": "Toxic epidermal necrolysis",
+  "region": "Skin and Body Surface",
+  "startMs": 40335700
+ },
+ {
+  "scene": 675,
+  "title": "Cutaneous small-vessel vasculitis",
+  "region": "Skin and Body Surface",
+  "startMs": 40395700
+ },
+ {
+  "scene": 676,
+  "title": "Discoid lupus erythematosus",
+  "region": "Skin and Body Surface",
+  "startMs": 40455700
+ },
+ {
+  "scene": 677,
+  "title": "Cutaneous mastocytosis",
+  "region": "Skin and Body Surface",
+  "startMs": 40515700
+ },
+ {
+  "scene": 678,
+  "title": "Mycosis fungoides",
+  "region": "Skin and Body Surface",
+  "startMs": 40575700
+ },
+ {
+  "scene": 679,
+  "title": "Merkel cell carcinoma",
+  "region": "Skin and Body Surface",
+  "startMs": 40635700
+ },
+ {
+  "scene": 680,
+  "title": "Keloid",
+  "region": "Skin and Body Surface",
+  "startMs": 40695700
+ },
+ {
+  "scene": 681,
+  "title": "Lichen planopilaris",
+  "region": "Skin and Body Surface",
+  "startMs": 40755700
+ },
+ {
+  "scene": 682,
+  "title": "Traction alopecia",
+  "region": "Skin and Body Surface",
+  "startMs": 40815700
+ },
+ {
+  "scene": 683,
+  "title": "Anagen effluvium",
+  "region": "Skin and Body Surface",
+  "startMs": 40875700
+ },
+ {
+  "scene": 684,
+  "title": "Ingrown toenail",
+  "region": "Skin and Body Surface",
+  "startMs": 40935700
+ },
+ {
+  "scene": 685,
+  "title": "Onycholysis",
+  "region": "Skin and Body Surface",
+  "startMs": 40995700
+ },
+ {
+  "scene": 686,
+  "title": "Tertiary adrenal insufficiency",
+  "region": "Upper Abdomen",
+  "startMs": 41055700
+ },
+ {
+  "scene": 687,
+  "title": "Adrenal crisis",
+  "region": "Upper Abdomen",
+  "startMs": 41115700
+ },
+ {
+  "scene": 688,
+  "title": "Adrenal adenoma",
+  "region": "Upper Abdomen",
+  "startMs": 41175700
+ },
+ {
+  "scene": 689,
+  "title": "Cushing disease",
+  "region": "Head and Brain",
+  "startMs": 41235700
+ },
+ {
+  "scene": 690,
+  "title": "Pituitary gigantism",
+  "region": "Head and Brain",
+  "startMs": 41295700
+ },
+ {
+  "scene": 691,
+  "title": "Sheehan syndrome",
+  "region": "Head and Brain",
+  "startMs": 41355700
+ },
+ {
+  "scene": 692,
+  "title": "Lymphocytic hypophysitis",
+  "region": "Head and Brain",
+  "startMs": 41415700
+ },
+ {
+  "scene": 693,
+  "title": "Nonfunctioning pituitary adenoma",
+  "region": "Head and Brain",
+  "startMs": 41475700
+ },
+ {
+  "scene": 694,
+  "title": "Silent thyroiditis",
+  "region": "Neck and Throat",
+  "startMs": 41535700
+ },
+ {
+  "scene": 695,
+  "title": "Iodine deficiency goiter",
+  "region": "Neck and Throat",
+  "startMs": 41595700
+ },
+ {
+  "scene": 696,
+  "title": "Thyroid storm",
+  "region": "Neck and Throat",
+  "startMs": 41655700
+ },
+ {
+  "scene": 697,
+  "title": "Myxedema coma",
+  "region": "Neck and Throat",
+  "startMs": 41715700
+ },
+ {
+  "scene": 698,
+  "title": "Tertiary hyperparathyroidism",
+  "region": "Neck and Throat",
+  "startMs": 41775700
+ },
+ {
+  "scene": 699,
+  "title": "Parathyroid carcinoma",
+  "region": "Neck and Throat",
+  "startMs": 41835700
+ },
+ {
+  "scene": 700,
+  "title": "Pseudohypoparathyroidism",
+  "region": "Whole Body",
+  "startMs": 41895700
+ },
+ {
+  "scene": 701,
+  "title": "Maturity-onset diabetes of the young",
+  "region": "Upper Abdomen",
+  "startMs": 41955700
+ },
+ {
+  "scene": 702,
+  "title": "Gestational diabetes",
+  "region": "Upper Abdomen",
+  "startMs": 42015700
+ },
+ {
+  "scene": 703,
+  "title": "Diabetic ketoacidosis",
+  "region": "Upper Abdomen",
+  "startMs": 42075700
+ },
+ {
+  "scene": 704,
+  "title": "Hyperosmolar hyperglycemic state",
+  "region": "Upper Abdomen",
+  "startMs": 42135700
+ },
+ {
+  "scene": 705,
+  "title": "Generalized lipodystrophy",
+  "region": "Whole Body",
+  "startMs": 42195700
+ },
+ {
+  "scene": 706,
+  "title": "Familial chylomicronemia syndrome",
+  "region": "Whole Body",
+  "startMs": 42255700
+ },
+ {
+  "scene": 707,
+  "title": "Scurvy",
+  "region": "Whole Body",
+  "startMs": 42315700
+ },
+ {
+  "scene": 708,
+  "title": "Beriberi",
+  "region": "Whole Body",
+  "startMs": 42375700
+ },
+ {
+  "scene": 709,
+  "title": "Pellagra",
+  "region": "Skin and Body Surface",
+  "startMs": 42435700
+ },
+ {
+  "scene": 710,
+  "title": "Acute intermittent porphyria",
+  "region": "Whole Body",
+  "startMs": 42495700
+ },
+ {
+  "scene": 711,
+  "title": "Placenta previa",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 42555700
+ },
+ {
+  "scene": 712,
+  "title": "Placental abruption",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 42615700
+ },
+ {
+  "scene": 713,
+  "title": "Placental insufficiency",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 42675700
+ },
+ {
+  "scene": 714,
+  "title": "Placenta accreta spectrum",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 42735700
+ },
+ {
+  "scene": 715,
+  "title": "Preeclampsia",
+  "region": "Whole Body",
+  "startMs": 42795700
+ },
+ {
+  "scene": 716,
+  "title": "Eclampsia",
+  "region": "Whole Body",
+  "startMs": 42855700
+ },
+ {
+  "scene": 717,
+  "title": "Uterine atony",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 42915700
+ },
+ {
+  "scene": 718,
+  "title": "Cervical insufficiency",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 42975700
+ },
+ {
+  "scene": 719,
+  "title": "Hydatidiform mole",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43035700
+ },
+ {
+  "scene": 720,
+  "title": "Gestational choriocarcinoma",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43095700
+ },
+ {
+  "scene": 721,
+  "title": "Intrauterine adhesions",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43155700
+ },
+ {
+  "scene": 722,
+  "title": "Endometrial polyp",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43215700
+ },
+ {
+  "scene": 723,
+  "title": "Uterine leiomyosarcoma",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43275700
+ },
+ {
+  "scene": 724,
+  "title": "Mature cystic teratoma",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43335700
+ },
+ {
+  "scene": 725,
+  "title": "Granulosa cell tumor",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43395700
+ },
+ {
+  "scene": 726,
+  "title": "Vaginal cancer",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43455700
+ },
+ {
+  "scene": 727,
+  "title": "Vulvodynia",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43515700
+ },
+ {
+  "scene": 728,
+  "title": "Mammary duct ectasia",
+  "region": "Chest and Thorax",
+  "startMs": 43575700
+ },
+ {
+  "scene": 729,
+  "title": "Breast abscess",
+  "region": "Chest and Thorax",
+  "startMs": 43635700
+ },
+ {
+  "scene": 730,
+  "title": "Intraductal papilloma",
+  "region": "Chest and Thorax",
+  "startMs": 43695700
+ },
+ {
+  "scene": 731,
+  "title": "Phyllodes tumor",
+  "region": "Chest and Thorax",
+  "startMs": 43755700
+ },
+ {
+  "scene": 732,
+  "title": "Gynecomastia",
+  "region": "Chest and Thorax",
+  "startMs": 43815700
+ },
+ {
+  "scene": 733,
+  "title": "Nonobstructive azoospermia",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43875700
+ },
+ {
+  "scene": 734,
+  "title": "Erectile dysfunction",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43935700
+ },
+ {
+  "scene": 735,
+  "title": "Ischemic priapism",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 43995700
+ },
+ {
+  "scene": 736,
+  "title": "Anemia of chronic disease",
+  "region": "Whole Body",
+  "startMs": 44055700
+ },
+ {
+  "scene": 737,
+  "title": "Pyruvate kinase deficiency",
+  "region": "Whole Body",
+  "startMs": 44115700
+ },
+ {
+  "scene": 738,
+  "title": "Hereditary elliptocytosis",
+  "region": "Whole Body",
+  "startMs": 44175700
+ },
+ {
+  "scene": 739,
+  "title": "Pure red cell aplasia",
+  "region": "Whole Body",
+  "startMs": 44235700
+ },
+ {
+  "scene": 740,
+  "title": "Paroxysmal nocturnal hemoglobinuria",
+  "region": "Whole Body",
+  "startMs": 44295700
+ },
+ {
+  "scene": 741,
+  "title": "Methemoglobinemia",
+  "region": "Whole Body",
+  "startMs": 44355700
+ },
+ {
+  "scene": 742,
+  "title": "Factor V Leiden thrombophilia",
+  "region": "Whole Body",
+  "startMs": 44415700
+ },
+ {
+  "scene": 743,
+  "title": "Hereditary antithrombin deficiency",
+  "region": "Whole Body",
+  "startMs": 44475700
+ },
+ {
+  "scene": 744,
+  "title": "Disseminated intravascular coagulation",
+  "region": "Whole Body",
+  "startMs": 44535700
+ },
+ {
+  "scene": 745,
+  "title": "Heparin-induced thrombocytopenia",
+  "region": "Whole Body",
+  "startMs": 44595700
+ },
+ {
+  "scene": 746,
+  "title": "Glanzmann thrombasthenia",
+  "region": "Whole Body",
+  "startMs": 44655700
+ },
+ {
+  "scene": 747,
+  "title": "Bernard-Soulier syndrome",
+  "region": "Whole Body",
+  "startMs": 44715700
+ },
+ {
+  "scene": 748,
+  "title": "Severe congenital neutropenia",
+  "region": "Whole Body",
+  "startMs": 44775700
+ },
+ {
+  "scene": 749,
+  "title": "Cyclic neutropenia",
+  "region": "Whole Body",
+  "startMs": 44835700
+ },
+ {
+  "scene": 750,
+  "title": "Hypereosinophilic syndrome",
+  "region": "Whole Body",
+  "startMs": 44895700
+ },
+ {
+  "scene": 751,
+  "title": "Hairy cell leukemia",
+  "region": "Whole Body",
+  "startMs": 44955700
+ },
+ {
+  "scene": 752,
+  "title": "Mantle cell lymphoma",
+  "region": "Whole Body",
+  "startMs": 45015700
+ },
+ {
+  "scene": 753,
+  "title": "Burkitt lymphoma",
+  "region": "Whole Body",
+  "startMs": 45075700
+ },
+ {
+  "scene": 754,
+  "title": "Waldenström macroglobulinemia",
+  "region": "Whole Body",
+  "startMs": 45135700
+ },
+ {
+  "scene": 755,
+  "title": "Monoclonal gammopathy of undetermined significance",
+  "region": "Whole Body",
+  "startMs": 45195700
+ },
+ {
+  "scene": 756,
+  "title": "X-linked agammaglobulinemia",
+  "region": "Whole Body",
+  "startMs": 45255700
+ },
+ {
+  "scene": 757,
+  "title": "Selective IgA deficiency",
+  "region": "Whole Body",
+  "startMs": 45315700
+ },
+ {
+  "scene": 758,
+  "title": "Hereditary angioedema",
+  "region": "Whole Body",
+  "startMs": 45375700
+ },
+ {
+  "scene": 759,
+  "title": "Hemophagocytic lymphohistiocytosis",
+  "region": "Whole Body",
+  "startMs": 45435700
+ },
+ {
+  "scene": 760,
+  "title": "Lymphedema",
+  "region": "Whole Body",
+  "startMs": 45495700
+ },
+ {
+  "scene": 761,
+  "title": "Syphilis",
+  "region": "Whole Body",
+  "startMs": 45555700
+ },
+ {
+  "scene": 762,
+  "title": "Gonorrhea",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 45615700
+ },
+ {
+  "scene": 763,
+  "title": "Chlamydial infection",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 45675700
+ },
+ {
+  "scene": 764,
+  "title": "Trichomoniasis",
+  "region": "Pelvis and Reproductive Region",
+  "startMs": 45735700
+ },
+ {
+  "scene": 765,
+  "title": "Cat scratch disease",
+  "region": "Whole Body",
+  "startMs": 45795700
+ },
+ {
+  "scene": 766,
+  "title": "Tularemia",
+  "region": "Whole Body",
+  "startMs": 45855700
+ },
+ {
+  "scene": 767,
+  "title": "Plague",
+  "region": "Whole Body",
+  "startMs": 45915700
+ },
+ {
+  "scene": 768,
+  "title": "Psittacosis",
+  "region": "Chest and Thorax",
+  "startMs": 45975700
+ },
+ {
+  "scene": 769,
+  "title": "Q fever",
+  "region": "Whole Body",
+  "startMs": 46035700
+ },
+ {
+  "scene": 770,
+  "title": "Ehrlichiosis",
+  "region": "Whole Body",
+  "startMs": 46095700
+ },
+ {
+  "scene": 771,
+  "title": "Anaplasmosis",
+  "region": "Whole Body",
+  "startMs": 46155700
+ },
+ {
+  "scene": 772,
+  "title": "Scrub typhus",
+  "region": "Whole Body",
+  "startMs": 46215700
+ },
+ {
+  "scene": 773,
+  "title": "Chikungunya",
+  "region": "Whole Body",
+  "startMs": 46275700
+ },
+ {
+  "scene": 774,
+  "title": "Zika virus disease",
+  "region": "Whole Body",
+  "startMs": 46335700
+ },
+ {
+  "scene": 775,
+  "title": "Yellow fever",
+  "region": "Upper Abdomen",
+  "startMs": 46395700
+ },
+ {
+  "scene": 776,
+  "title": "West Nile virus disease",
+  "region": "Head and Brain",
+  "startMs": 46455700
+ },
+ {
+  "scene": 777,
+  "title": "Japanese encephalitis",
+  "region": "Head and Brain",
+  "startMs": 46515700
+ },
+ {
+  "scene": 778,
+  "title": "Mpox",
+  "region": "Skin and Body Surface",
+  "startMs": 46575700
+ },
+ {
+  "scene": 779,
+  "title": "Hand foot and mouth disease",
+  "region": "Skin and Body Surface",
+  "startMs": 46635700
+ },
+ {
+  "scene": 780,
+  "title": "Hantavirus pulmonary syndrome",
+  "region": "Chest and Thorax",
+  "startMs": 46695700
+ },
+ {
+  "scene": 781,
+  "title": "Babesiosis",
+  "region": "Whole Body",
+  "startMs": 46755700
+ },
+ {
+  "scene": 782,
+  "title": "Chagas disease",
+  "region": "Chest and Thorax",
+  "startMs": 46815700
+ },
+ {
+  "scene": 783,
+  "title": "Lymphatic filariasis",
+  "region": "Whole Body",
+  "startMs": 46875700
+ },
+ {
+  "scene": 784,
+  "title": "Cutaneous leishmaniasis",
+  "region": "Skin and Body Surface",
+  "startMs": 46935700
+ },
+ {
+  "scene": 785,
+  "title": "Trichinellosis",
+  "region": "Whole Body",
+  "startMs": 46995700
+ },
+ {
+  "scene": 786,
+  "title": "Tuberous sclerosis complex",
+  "region": "Whole Body",
+  "startMs": 47055700
+ },
+ {
+  "scene": 787,
+  "title": "Neurofibromatosis type 1",
+  "region": "Whole Body",
+  "startMs": 47115700
+ },
+ {
+  "scene": 788,
+  "title": "NF2-related schwannomatosis",
+  "region": "Head and Brain",
+  "startMs": 47175700
+ },
+ {
+  "scene": 789,
+  "title": "Mucopolysaccharidosis type I",
+  "region": "Whole Body",
+  "startMs": 47235700
+ },
+ {
+  "scene": 790,
+  "title": "Mucopolysaccharidosis type II",
+  "region": "Whole Body",
+  "startMs": 47295700
+ },
+ {
+  "scene": 791,
+  "title": "Mucopolysaccharidosis type III",
+  "region": "Head and Brain",
+  "startMs": 47355700
+ },
+ {
+  "scene": 792,
+  "title": "Mucopolysaccharidosis type IV",
+  "region": "Whole Body",
+  "startMs": 47415700
+ },
+ {
+  "scene": 793,
+  "title": "Acid sphingomyelinase deficiency",
+  "region": "Whole Body",
+  "startMs": 47475700
+ },
+ {
+  "scene": 794,
+  "title": "Niemann-Pick disease type C",
+  "region": "Head and Brain",
+  "startMs": 47535700
+ },
+ {
+  "scene": 795,
+  "title": "Metachromatic leukodystrophy",
+  "region": "Head and Brain",
+  "startMs": 47595700
+ },
+ {
+  "scene": 796,
+  "title": "X-linked adrenoleukodystrophy",
+  "region": "Head and Brain",
+  "startMs": 47655700
+ },
+ {
+  "scene": 797,
+  "title": "Ataxia-telangiectasia",
+  "region": "Whole Body",
+  "startMs": 47715700
+ },
+ {
+  "scene": 798,
+  "title": "Cri-du-chat syndrome",
+  "region": "Whole Body",
+  "startMs": 47775700
+ },
+ {
+  "scene": 799,
+  "title": "CHARGE syndrome",
+  "region": "Whole Body",
+  "startMs": 47835700
+ },
+ {
+  "scene": 800,
+  "title": "Cleft lip and palate",
+  "region": "Face and Oral Cavity",
+  "startMs": 47895700
+ },
+ {
+  "scene": 801,
+  "title": "Unilateral renal agenesis",
+  "region": "Upper Abdomen",
+  "startMs": 47955700
+ },
+ {
+  "scene": 802,
+  "title": "Thank You for Watching",
+  "region": "Conclusion",
+  "startMs": 48015700
+ }
+]
