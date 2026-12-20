@@ -43,8 +43,6 @@ landscapeControl(frame,p,'Fullscreen Landscape');
 el('p','If the video is still processing in Google Drive, please try again later or use the download option.',p).className='lecture-note';
 let actions=el('div',null,p);actions.className='controls lecture-actions';
 const download=el('a','Download This Video',actions);download.className='action plass-action-link';download.href='https://drive.google.com/uc?export=download&id='+lectureId;download.target='_blank';download.rel='noopener';
-const youtubeUrl=media.lectureYouTube;
-if(typeof youtubeUrl==='string'&&/^https:\/\/(?:www\.)?(?:youtube\.com\/watch\?|youtu\.be\/)/i.test(youtubeUrl)){let a=el('a','Watch on YouTube',actions);a.className='action plass-action-link';a.href=youtubeUrl;a.target='_blank';a.rel='noopener'}else{let y=btn('YouTube link coming soon',()=>{},actions);y.disabled=true}
 el('small','MP4 · 5.63 GB. Google Drive may ask you to confirm the download.',p);
 el('h2','About the lecture',p);
 el('p','Discover human diseases through an educational lecture that connects anatomy with the conditions that affect the human body. Explore how diseases relate to organs, tissues and body systems, with narrated explanations and anatomical visuals.',p);
